@@ -19,8 +19,11 @@ const QUANTS: Quantization[] = ["Q4_K_M", "Q8_0", "FP16"];
 export default function LlmCalculator({ chips, macs, llms }: Props) {
   const market = useMarket();
   const appleChips = useMemo(
-    () => chips.filter((c) => c.family !== "Intel"),
-    [chips]
+    () => {
+      const used = new Set(macs.flatMap((m) => m.chipIds));
+      return chips.filter((c) => c.family !== "Intel" && used.has(c.id));
+    },
+    [chips, macs]
   );
 
   const [mode, setMode] = useState<"by-mac" | "by-model">("by-mac");
@@ -151,7 +154,7 @@ export default function LlmCalculator({ chips, macs, llms }: Props) {
                 id="chip-select"
                 value={selectedChip.id}
                 onChange={(e) => handleChipChange(e.target.value)}
-                className="w-full rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-sm font-medium"
+                className="w-full min-h-11 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-base font-medium"
               >
                 {appleChips.map((c) => (
                   <option key={c.id} value={c.id}>
@@ -196,7 +199,43 @@ export default function LlmCalculator({ chips, macs, llms }: Props) {
             </div>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70">
+          <div className="md:hidden space-y-3">
+            {macResults.map(({ llm, best, q4 }) => (
+              <article
+                key={llm.id}
+                className={"rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-4 " + (best ? "" : "opacity-60")}
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <div className="font-semibold text-zinc-900 dark:text-white">{llm.name}</div>
+                    <div className="text-xs text-zinc-500">{llm.family} · {llm.paramsB}B{llm.isMoE ? " · MoE " + llm.activeParamsB + "B active" : ""}</div>
+                  </div>
+                  <div className="text-right shrink-0">
+                    {best ? (
+                      <div className="font-semibold text-emerald-700 dark:text-emerald-400">~{best.fit.estimatedTokPerSec} tok/s</div>
+                    ) : (
+                      <div className="text-sm text-zinc-500">—</div>
+                    )}
+                  </div>
+                </div>
+                <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
+                  <div>
+                    <dt className="text-xs text-zinc-500">Best quant</dt>
+                    <dd className="font-medium">{best ? best.quant + " (" + best.fit.comfort + ")" : "Too large"}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs text-zinc-500">RAM needed</dt>
+                    <dd className="font-mono">{best ? best.fit.totalRequiredGB + " GB" : q4.totalRequiredGB + " GB (Q4)"}</dd>
+                  </div>
+                </dl>
+                <code className="mt-3 inline-block max-w-full break-all text-xs px-2 py-1 rounded bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">
+                  ollama run {llm.ollamaTag}
+                </code>
+              </article>
+            ))}
+          </div>
+
+          <div className="hidden md:block overflow-x-auto rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70">
             <table className="w-full text-left text-sm">
               <thead className="border-b border-zinc-200 dark:border-zinc-800 text-xs uppercase tracking-wider text-zinc-500 bg-zinc-50/70 dark:bg-zinc-900">
                 <tr>
@@ -277,7 +316,7 @@ export default function LlmCalculator({ chips, macs, llms }: Props) {
                 id="llm-select"
                 value={selectedLlm.id}
                 onChange={(e) => setLlmId(e.target.value)}
-                className="w-full rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-sm font-medium"
+                className="w-full min-h-11 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-base font-medium"
               >
                 {llms.map((l) => (
                   <option key={l.id} value={l.id}>

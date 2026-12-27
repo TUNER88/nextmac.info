@@ -590,5 +590,143 @@
     "geekbenchMulti": 7326,
     "geekbenchMetal": 45000,
     "maxExternalDisplays": 6
+  },
+  {
+    "id": "a20-pro",
+    "name": "Apple A20 Pro",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 7,
+    "memoryBandwidthGBs": 115.2,
+    "ramOptionsGB": [
+      12
+    ],
+    "geekbenchSingle": 4733,
+    "geekbenchMulti": 12836,
+    "geekbenchMetal": 65153,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a19-pro",
+    "name": "Apple A19 Pro",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 6,
+    "memoryBandwidthGBs": 76.8,
+    "ramOptionsGB": [
+      12
+    ],
+    "geekbenchSingle": 3970,
+    "geekbenchMulti": 10558,
+    "geekbenchMetal": 45708,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a19",
+    "name": "Apple A19",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 5,
+    "memoryBandwidthGBs": 68.2,
+    "ramOptionsGB": [
+      8
+    ],
+    "geekbenchSingle": 3692,
+    "geekbenchMulti": 9454,
+    "geekbenchMetal": 37553,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a18",
+    "name": "Apple A18",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 5,
+    "memoryBandwidthGBs": 60,
+    "ramOptionsGB": [
+      8
+    ],
+    "geekbenchSingle": 3431,
+    "geekbenchMulti": 8638,
+    "geekbenchMetal": 28010,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a17-pro",
+    "name": "Apple A17 Pro",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 6,
+    "memoryBandwidthGBs": 51.2,
+    "ramOptionsGB": [
+      8
+    ],
+    "geekbenchSingle": 2969,
+    "geekbenchMulti": 7599,
+    "geekbenchMetal": 28057,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a16",
+    "name": "Apple A16 Bionic",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 5,
+    "memoryBandwidthGBs": 51.2,
+    "ramOptionsGB": [
+      6
+    ],
+    "geekbenchSingle": 2631,
+    "geekbenchMulti": 6602,
+    "geekbenchMetal": 22851,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a15",
+    "name": "Apple A15 Bionic",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 5,
+    "memoryBandwidthGBs": 34.1,
+    "ramOptionsGB": [
+      4,
+      6
+    ],
+    "geekbenchSingle": 2315,
+    "geekbenchMulti": 5753,
+    "geekbenchMetal": 20400,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a14",
+    "name": "Apple A14 Bionic",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 4,
+    "memoryBandwidthGBs": 34.1,
+    "ramOptionsGB": [
+      4,
+      6
+    ],
+    "geekbenchSingle": 2095,
+    "geekbenchMulti": 5297,
+    "geekbenchMetal": 16822,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "a13",
+    "name": "Apple A13 Bionic",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 4,
+    "memoryBandwidthGBs": 34.1,
+    "ramOptionsGB": [
+      3,
+      4
+    ],
+    "geekbenchSingle": 1749,
+    "geekbenchMulti": 3989,
+    "geekbenchMetal": 13902,
+    "maxExternalDisplays": 1
   }
 ]

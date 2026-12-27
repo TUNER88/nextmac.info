@@ -106,7 +106,7 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
             id="from-mac"
             value={fromMac.slug}
             onChange={(e) => setFromSlug(e.target.value)}
-            className="w-full rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-sm font-medium"
+            className="w-full min-h-11 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-base font-medium"
           >
             <optgroup label="Current lineup">
               {[...currentMacs].sort(byNewest).map((m) => (
@@ -150,7 +150,7 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
             id="to-mac"
             value={toMac.slug}
             onChange={(e) => handleToMacChange(e.target.value)}
-            className="w-full rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-sm font-medium"
+            className="w-full min-h-11 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-base font-medium"
           >
             {currentMacs.map((m) => (
               <option key={m.slug} value={m.slug}>
@@ -169,7 +169,7 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
                     key={cid}
                     type="button"
                     onClick={() => setToChipId(cid)}
-                    className={`px-3 py-1 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${
+                    className={`min-h-11 px-3 py-2 rounded-full text-sm font-semibold border transition-colors cursor-pointer ${
                       toChip.id === cid
                         ? "border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950"
                         : "border-zinc-300 dark:border-zinc-700"
@@ -210,21 +210,21 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
                 </span>
               </div>
               <div className="space-y-1">
-                <div className="flex items-center gap-3">
-                  <span className="w-20 text-xs text-zinc-500 truncate">Current</span>
-                  <div className="flex-1 h-2.5 rounded-full bg-zinc-100 dark:bg-zinc-800 overflow-hidden">
+                <div className="flex items-center gap-2 sm:gap-3">
+                  <span className="w-16 sm:w-20 shrink-0 text-xs text-zinc-500 truncate">Current</span>
+                  <div className="flex-1 min-w-0 h-2.5 rounded-full bg-zinc-100 dark:bg-zinc-800 overflow-hidden">
                     <div className="h-full rounded-full bg-zinc-400 dark:bg-zinc-600" style={{ width: `${fromPct}%` }} />
                   </div>
-                  <span className="w-24 text-right text-xs font-mono text-zinc-500">
+                  <span className="w-[4.75rem] sm:w-24 shrink-0 text-right text-xs font-mono text-zinc-500">
                     {m.from.toLocaleString()} {m.unit}
                   </span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <span className="w-20 text-xs font-medium text-zinc-900 dark:text-white truncate">Upgrade</span>
-                  <div className="flex-1 h-2.5 rounded-full bg-zinc-100 dark:bg-zinc-800 overflow-hidden">
+                <div className="flex items-center gap-2 sm:gap-3">
+                  <span className="w-16 sm:w-20 shrink-0 text-xs font-medium text-zinc-900 dark:text-white truncate">Upgrade</span>
+                  <div className="flex-1 min-w-0 h-2.5 rounded-full bg-zinc-100 dark:bg-zinc-800 overflow-hidden">
                     <div className="h-full rounded-full bg-blue-600 dark:bg-blue-400" style={{ width: `${toPct}%` }} />
                   </div>
-                  <span className="w-24 text-right text-xs font-mono font-semibold text-zinc-900 dark:text-white">
+                  <span className="w-[4.75rem] sm:w-24 shrink-0 text-right text-xs font-mono font-semibold text-zinc-900 dark:text-white">
                     {m.to.toLocaleString()} {m.unit}
                   </span>
                 </div>

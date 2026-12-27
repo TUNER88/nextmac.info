@@ -1,25 +1,25 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import MacosTracker from "../components/MacosTracker";
-import { macosVersions, macs } from "../lib/data";
+import LifecycleShell from "../components/LifecycleShell";
+import { iosVersions, ipads, ipadosVersions, iphones, macosVersions, macs } from "../lib/data";
 
 const supportedOS = macosVersions.filter((v) => v.supported);
 ---
 
 <BaseLayout
-  title="macOS Support & Vintage / Obsolete Mac Tracker | nextmac.info"
-  description="Check supported macOS versions, security update horizons, and Apple Vintage or Obsolete status for every Mac before buying new or used."
+  title="OS & Lifecycle — macOS, iPadOS, iOS, Vintage & Obsolete | nextmac.info"
+  description="Check supported macOS, iPadOS, and iOS versions and Apple Vintage or Obsolete status for Macs, iPads, and iPhones before buying new or used."
 >
-  <section class="mb-8">
+  <section class="mb-6 sm:mb-8">
     <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-white">
-      macOS &amp; Vintage Tracker
+      OS &amp; Lifecycle
     </h1>
     <p class="mt-2 max-w-2xl text-zinc-600 dark:text-zinc-400">
-      Synced automatically with endoflife.date. Essential for checking security update longevity before buying a new or secondhand Mac.
+      Synced automatically with endoflife.date. Check security-update longevity and Vintage or Obsolete status for Mac, iPad, and iPhone.
     </p>
   </section>
 
-  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-8" data-macos-summary>
     {supportedOS.map((os) => (
       <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-4">
         <div class="flex items-center justify-between">
@@ -38,5 +38,13 @@ const supportedOS = macosVersions.filter((v) => v.supported);
     ))}
   </div>
 
-  <MacosTracker client:load macs={macs} macosVersions={macosVersions} />
+  <LifecycleShell
+    client:load
+    macs={macs}
+    ipads={ipads}
+    iphones={iphones}
+    macosVersions={macosVersions}
+    iosVersions={iosVersions}
+    ipadosVersions={ipadosVersions}
+  />
 </BaseLayout>

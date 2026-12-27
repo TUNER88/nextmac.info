@@ -86,7 +86,7 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
                 key={w.id}
                 type="button"
                 onClick={() => setInput((prev) => ({ ...prev, workload: w.id }))}
-                className={`text-left px-3.5 py-2.5 rounded-xl border transition-colors cursor-pointer ${
+                className={`text-left min-h-11 px-3.5 py-2.5 rounded-xl border transition-colors cursor-pointer ${
                   input.workload === w.id
                     ? "border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950"
                     : "border-zinc-200 dark:border-zinc-800 hover:border-zinc-400"
@@ -117,7 +117,7 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
                 key={p.id}
                 type="button"
                 onClick={() => setInput((prev) => ({ ...prev, portability: p.id }))}
-                className={`px-2.5 py-2 rounded-xl border text-center transition-colors cursor-pointer ${
+                className={`min-h-11 px-2.5 py-2 rounded-xl border text-center transition-colors cursor-pointer ${
                   input.portability === p.id
                     ? "border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950"
                     : "border-zinc-200 dark:border-zinc-800 hover:border-zinc-400"
@@ -133,13 +133,13 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
           <label className="block text-sm font-semibold text-zinc-900 dark:text-white mb-2">
             3. External Monitors
           </label>
-          <div className="grid grid-cols-4 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
             {([0, 1, 2, 3] as const).map((n) => (
               <button
                 key={n}
                 type="button"
                 onClick={() => setInput((prev) => ({ ...prev, externalMonitors: n }))}
-                className={`py-2 rounded-xl border text-sm font-medium transition-colors cursor-pointer ${
+                className={`min-h-11 py-2 rounded-xl border text-sm font-medium transition-colors cursor-pointer ${
                   input.externalMonitors === n
                     ? "border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950"
                     : "border-zinc-200 dark:border-zinc-800 hover:border-zinc-400"
@@ -166,7 +166,7 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
             onChange={(e) =>
               setInput((prev) => ({ ...prev, budgetUSD: Number(e.target.value) }))
             }
-            className="w-full accent-zinc-900 dark:accent-white"
+            className="w-full h-11 accent-zinc-900 dark:accent-white"
           />
           <div className="flex justify-between text-xs text-zinc-500 mt-1">
             <span>{formatPrice(marketInfo.budgetMin, market)}</span>
@@ -185,7 +185,7 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
                 key={ai.id}
                 type="button"
                 onClick={() => setInput((prev) => ({ ...prev, localAi: ai.id }))}
-                className={`text-left px-3 py-2 rounded-xl border text-xs font-medium transition-colors cursor-pointer ${
+                className={`text-left min-h-11 px-3 py-2 rounded-xl border text-sm font-medium transition-colors cursor-pointer ${
                   input.localAi === ai.id
                     ? "border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950"
                     : "border-zinc-200 dark:border-zinc-800 hover:border-zinc-400"
@@ -207,7 +207,7 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
                 key={s.id}
                 type="button"
                 onClick={() => setInput((prev) => ({ ...prev, storage: s.id }))}
-                className={`py-2 px-2 rounded-xl border text-xs font-medium transition-colors cursor-pointer ${
+                className={`min-h-11 py-2 px-2 rounded-xl border text-sm font-medium transition-colors cursor-pointer ${
                   input.storage === s.id
                     ? "border-zinc-900 bg-zinc-900 text-white dark:border-white dark:bg-white dark:text-zinc-950"
                     : "border-zinc-200 dark:border-zinc-800 hover:border-zinc-400"

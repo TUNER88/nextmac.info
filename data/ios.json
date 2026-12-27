@@ -1,0 +1,130 @@
+[
+  {
+    "version": "27",
+    "codename": "iOS 27",
+    "releaseDate": "2026-09-14",
+    "eol": null,
+    "supported": true,
+    "latest": "27.3.1"
+  },
+  {
+    "version": "26",
+    "codename": "iOS 26",
+    "releaseDate": "2025-09-15",
+    "eol": null,
+    "supported": true,
+    "latest": "26.7.4"
+  },
+  {
+    "version": "18",
+    "codename": "iOS 18",
+    "releaseDate": "2024-09-16",
+    "eol": null,
+    "supported": true,
+    "latest": "18.7.13"
+  },
+  {
+    "version": "17",
+    "codename": "iOS 17",
+    "releaseDate": "2023-09-18",
+    "eol": "2025-05-13",
+    "supported": false,
+    "latest": "17.7.7"
+  },
+  {
+    "version": "16",
+    "codename": "iOS 16",
+    "releaseDate": "2022-09-12",
+    "eol": null,
+    "supported": true,
+    "latest": "16.7.16"
+  },
+  {
+    "version": "15",
+    "codename": "iOS 15",
+    "releaseDate": "2021-09-20",
+    "eol": null,
+    "supported": true,
+    "latest": "15.8.8"
+  },
+  {
+    "version": "14",
+    "codename": "iOS 14",
+    "releaseDate": "2020-09-16",
+    "eol": "2021-10-26",
+    "supported": false,
+    "latest": "14.8.1"
+  },
+  {
+    "version": "13",
+    "codename": "iOS 13",
+    "releaseDate": "2019-09-19",
+    "eol": "2020-09-16",
+    "supported": false,
+    "latest": "13.7"
+  },
+  {
+    "version": "12",
+    "codename": "iOS 12",
+    "releaseDate": "2018-09-17",
+    "eol": "2026-01-26",
+    "supported": false,
+    "latest": "12.5.8"
+  },
+  {
+    "version": "11",
+    "codename": "iOS 11",
+    "releaseDate": "2017-09-19",
+    "eol": "2018-10-08",
+    "supported": false,
+    "latest": "11.4.1"
+  },
+  {
+    "version": "10",
+    "codename": "iOS 10",
+    "releaseDate": "2016-09-13",
+    "eol": "2019-07-22",
+    "supported": false,
+    "latest": "10.3.4"
+  },
+  {
+    "version": "9",
+    "codename": "iOS 9",
+    "releaseDate": "2015-09-16",
+    "eol": "2019-07-22",
+    "supported": false,
+    "latest": "9.3.6"
+  },
+  {
+    "version": "8",
+    "codename": "iOS 8",
+    "releaseDate": "2014-09-17",
+    "eol": "2015-09-30",
+    "supported": false,
+    "latest": "8.4.1"
+  },
+  {
+    "version": "7",
+    "codename": "iOS 7",
+    "releaseDate": "2013-09-18",
+    "eol": "2014-10-20",
+    "supported": false,
+    "latest": "7.1.2"
+  },
+  {
+    "version": "6",
+    "codename": "iOS 6",
+    "releaseDate": "2012-09-19",
+    "eol": "2013-09-26",
+    "supported": false,
+    "latest": "6.1.6"
+  },
+  {
+    "version": "5",
+    "codename": "iOS 5",
+    "releaseDate": "2011-10-12",
+    "eol": "2012-11-01",
+    "supported": false,
+    "latest": "5.1.1"
+  }
+]

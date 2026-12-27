@@ -41,7 +41,7 @@ export default function BuyersGuideGrid({ items }: { items: MacGuideItem[] }) {
               key={f.id}
               type="button"
               onClick={() => setFilter(f.id)}
-              className={`px-3.5 py-1.5 rounded-full text-sm font-medium transition-colors cursor-pointer ${
+              className={`min-h-11 px-3.5 py-2 rounded-full text-sm font-medium transition-colors cursor-pointer ${
                 filter === f.id
                   ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
                   : "bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400"

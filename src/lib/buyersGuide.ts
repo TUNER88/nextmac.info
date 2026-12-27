@@ -68,7 +68,7 @@ export function evaluateBuyersGuide(
     summary = "Recently updated — near the start of its product cycle.";
   } else if (ratio < 0.75) {
     status = "Neutral";
-    summary = "Mid-cycle — fine to buy if you need a Mac now.";
+    summary = "Mid-cycle — fine to buy if you need one now.";
   } else if (ratio < 0.95) {
     status = "Caution";
     summary = "Approaching end of cycle — a refresh is likely within months.";

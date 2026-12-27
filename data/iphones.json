@@ -1,0 +1,994 @@
+[
+  {
+    "slug": "iphone-duo",
+    "name": "iPhone Duo",
+    "category": "foldable",
+    "current": true,
+    "releaseDate": "2026-10-23",
+    "releaseHistory": [
+      "2026-10-23"
+    ],
+    "chipIds": [
+      "a20-pro"
+    ],
+    "basePriceUSD": 1999,
+    "prices": {
+      "US": 1999,
+      "DE": 2299,
+      "UK": 1999,
+      "CA": 2999,
+      "AU": 3499,
+      "JP": 364800
+    },
+    "batteryHours": 31,
+    "display": "7.6-inch inner OLED and 5.4-inch outer OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 12,
+    "minOS": "27",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Apple's first foldable iPhone, released October 23, 2026. Video playback is up to 31 hours on the inner display and 44 hours on the outer display."
+  },
+  {
+    "slug": "iphone-18-pro",
+    "name": "iPhone 18 Pro",
+    "category": "pro",
+    "current": true,
+    "releaseDate": "2026-09-18",
+    "releaseHistory": [
+      "2023-09-22",
+      "2024-09-20",
+      "2025-09-19",
+      "2026-09-18"
+    ],
+    "chipIds": [
+      "a20-pro"
+    ],
+    "basePriceUSD": 1199,
+    "prices": {
+      "US": 1199,
+      "DE": 1449,
+      "UK": 1199,
+      "CA": 1749,
+      "AU": 2099,
+      "JP": 219800
+    },
+    "batteryHours": 36,
+    "display": "6.3-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 12,
+    "minOS": "27",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released September 18, 2026 with the A20 Pro and a variable-aperture Fusion Main camera."
+  },
+  {
+    "slug": "iphone-18-pro-max",
+    "name": "iPhone 18 Pro Max",
+    "category": "pro",
+    "current": true,
+    "releaseDate": "2026-09-18",
+    "releaseHistory": [
+      "2023-09-22",
+      "2024-09-20",
+      "2025-09-19",
+      "2026-09-18"
+    ],
+    "chipIds": [
+      "a20-pro"
+    ],
+    "basePriceUSD": 1299,
+    "prices": {
+      "US": 1299,
+      "DE": 1599,
+      "UK": 1299,
+      "CA": 1899,
+      "AU": 2299,
+      "JP": 239800
+    },
+    "batteryHours": 45,
+    "display": "6.9-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 12,
+    "minOS": "27",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released September 18, 2026 with the A20 Pro. Up to 45 hours of video playback."
+  },
+  {
+    "slug": "iphone-air",
+    "name": "iPhone Air",
+    "category": "air",
+    "current": true,
+    "releaseDate": "2025-09-19",
+    "releaseHistory": [
+      "2025-09-19"
+    ],
+    "chipIds": [
+      "a19-pro"
+    ],
+    "basePriceUSD": 1099,
+    "prices": {
+      "US": 1099,
+      "DE": 1299,
+      "UK": 1099,
+      "CA": 1599,
+      "AU": 1899,
+      "JP": 189800
+    },
+    "batteryHours": 27,
+    "display": "6.5-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 12,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released September 19, 2025. US starting price was raised from $999 to $1,099 on September 9, 2026."
+  },
+  {
+    "slug": "iphone-17",
+    "name": "iPhone 17",
+    "category": "standard",
+    "current": true,
+    "releaseDate": "2025-09-19",
+    "releaseHistory": [
+      "2022-09-16",
+      "2023-09-22",
+      "2024-09-20",
+      "2025-09-19"
+    ],
+    "chipIds": [
+      "a19"
+    ],
+    "basePriceUSD": 929,
+    "prices": {
+      "US": 929,
+      "DE": 1099,
+      "UK": 899,
+      "CA": 1299,
+      "AU": 1549,
+      "JP": 159800
+    },
+    "batteryHours": 30,
+    "display": "6.3-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 8,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released September 19, 2025. US Apple Store unlocked price is $929; carrier-connected pricing starts at $899."
+  },
+  {
+    "slug": "iphone-17e",
+    "name": "iPhone 17e",
+    "category": "standard",
+    "current": true,
+    "releaseDate": "2026-03-11",
+    "releaseHistory": [
+      "2025-02-28",
+      "2026-03-11"
+    ],
+    "chipIds": [
+      "a19"
+    ],
+    "basePriceUSD": 699,
+    "prices": {
+      "US": 699,
+      "DE": 849,
+      "UK": 699,
+      "CA": 999,
+      "AU": 1149,
+      "JP": 124800
+    },
+    "batteryHours": 26,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 8,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released March 11, 2026 with the A19 chip, 256GB starting storage, and MagSafe."
+  },
+  {
+    "slug": "iphone-16",
+    "name": "iPhone 16",
+    "category": "standard",
+    "current": true,
+    "releaseDate": "2024-09-20",
+    "releaseHistory": [
+      "2022-09-16",
+      "2023-09-22",
+      "2024-09-20"
+    ],
+    "chipIds": [
+      "a18"
+    ],
+    "basePriceUSD": 829,
+    "prices": {
+      "US": 829,
+      "DE": 999,
+      "UK": 799,
+      "CA": 1149,
+      "AU": 1349,
+      "JP": 139800
+    },
+    "batteryHours": 22,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Still sold as a lower-cost current iPhone. US Apple Store unlocked price is $829; carrier-connected pricing starts at $799."
+  },
+  {
+    "slug": "iphone-17-pro",
+    "name": "iPhone 17 Pro",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2025-09-19",
+    "releaseHistory": [
+      "2023-09-22",
+      "2024-09-20",
+      "2025-09-19"
+    ],
+    "chipIds": [
+      "a19-pro"
+    ],
+    "basePriceUSD": 1099,
+    "prices": {
+      "US": 1099,
+      "DE": 1328,
+      "UK": 1099,
+      "CA": 1603,
+      "AU": 1924,
+      "JP": 201500
+    },
+    "batteryHours": 33,
+    "display": "6.3-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 12,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued after the iPhone 18 Pro launched in September 2026. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-17-pro-max",
+    "name": "iPhone 17 Pro Max",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2025-09-19",
+    "releaseHistory": [
+      "2023-09-22",
+      "2024-09-20",
+      "2025-09-19"
+    ],
+    "chipIds": [
+      "a19-pro"
+    ],
+    "basePriceUSD": 1199,
+    "prices": {
+      "US": 1199,
+      "DE": 1449,
+      "UK": 1199,
+      "CA": 1749,
+      "AU": 2099,
+      "JP": 219800
+    },
+    "batteryHours": 39,
+    "display": "6.9-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 12,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued after the iPhone 18 Pro Max launched in September 2026. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-16-pro",
+    "name": "iPhone 16 Pro",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2024-09-20",
+    "releaseHistory": [
+      "2023-09-22",
+      "2024-09-20"
+    ],
+    "chipIds": [
+      "a18-pro"
+    ],
+    "basePriceUSD": 999,
+    "prices": {
+      "US": 999,
+      "DE": 1207,
+      "UK": 999,
+      "CA": 1457,
+      "AU": 1749,
+      "JP": 183100
+    },
+    "batteryHours": 27,
+    "display": "6.3-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-16-pro-max",
+    "name": "iPhone 16 Pro Max",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2024-09-20",
+    "releaseHistory": [
+      "2023-09-22",
+      "2024-09-20"
+    ],
+    "chipIds": [
+      "a18-pro"
+    ],
+    "basePriceUSD": 1199,
+    "prices": {
+      "US": 1199,
+      "DE": 1449,
+      "UK": 1199,
+      "CA": 1749,
+      "AU": 2099,
+      "JP": 219800
+    },
+    "batteryHours": 33,
+    "display": "6.9-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-16-plus",
+    "name": "iPhone 16 Plus",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2024-09-20",
+    "releaseHistory": [
+      "2022-10-07",
+      "2023-09-22",
+      "2024-09-20"
+    ],
+    "chipIds": [
+      "a18"
+    ],
+    "basePriceUSD": 899,
+    "prices": {
+      "US": 899,
+      "DE": 1086,
+      "UK": 899,
+      "CA": 1311,
+      "AU": 1574,
+      "JP": 164800
+    },
+    "batteryHours": 27,
+    "display": "6.7-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-16e",
+    "name": "iPhone 16e",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2025-02-28",
+    "releaseHistory": [
+      "2025-02-28"
+    ],
+    "chipIds": [
+      "a18"
+    ],
+    "basePriceUSD": 599,
+    "prices": {
+      "US": 599,
+      "DE": 724,
+      "UK": 599,
+      "CA": 874,
+      "AU": 1049,
+      "JP": 109800
+    },
+    "batteryHours": 26,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued after the iPhone 17e. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-15-pro",
+    "name": "iPhone 15 Pro",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2023-09-22",
+    "releaseHistory": [
+      "2022-09-16",
+      "2023-09-22"
+    ],
+    "chipIds": [
+      "a17-pro"
+    ],
+    "basePriceUSD": 999,
+    "prices": {
+      "US": 999,
+      "DE": 1207,
+      "UK": 999,
+      "CA": 1457,
+      "AU": 1749,
+      "JP": 183100
+    },
+    "batteryHours": 23,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 8,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-15-pro-max",
+    "name": "iPhone 15 Pro Max",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2023-09-22",
+    "releaseHistory": [
+      "2022-09-16",
+      "2023-09-22"
+    ],
+    "chipIds": [
+      "a17-pro"
+    ],
+    "basePriceUSD": 1199,
+    "prices": {
+      "US": 1199,
+      "DE": 1449,
+      "UK": 1199,
+      "CA": 1749,
+      "AU": 2099,
+      "JP": 219800
+    },
+    "batteryHours": 29,
+    "display": "6.7-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 3, up to 10Gb/s)"
+    ],
+    "ramGB": 8,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-15",
+    "name": "iPhone 15",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2023-09-22",
+    "releaseHistory": [
+      "2022-09-16",
+      "2023-09-22"
+    ],
+    "chipIds": [
+      "a16"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 966,
+      "UK": 799,
+      "CA": 1166,
+      "AU": 1399,
+      "JP": 146500
+    },
+    "batteryHours": 20,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 6,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-15-plus",
+    "name": "iPhone 15 Plus",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2023-09-22",
+    "releaseHistory": [
+      "2022-10-07",
+      "2023-09-22"
+    ],
+    "chipIds": [
+      "a16"
+    ],
+    "basePriceUSD": 899,
+    "prices": {
+      "US": 899,
+      "DE": 1086,
+      "UK": 899,
+      "CA": 1311,
+      "AU": 1574,
+      "JP": 164800
+    },
+    "batteryHours": 26,
+    "display": "6.7-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C (USB 2)"
+    ],
+    "ramGB": 6,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-14-pro",
+    "name": "iPhone 14 Pro",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2022-09-16",
+    "releaseHistory": [
+      "2021-09-24",
+      "2022-09-16"
+    ],
+    "chipIds": [
+      "a16"
+    ],
+    "basePriceUSD": 999,
+    "prices": {
+      "US": 999,
+      "DE": 1207,
+      "UK": 999,
+      "CA": 1457,
+      "AU": 1749,
+      "JP": 183100
+    },
+    "batteryHours": 23,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "16",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-14-pro-max",
+    "name": "iPhone 14 Pro Max",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2022-09-16",
+    "releaseHistory": [
+      "2021-09-24",
+      "2022-09-16"
+    ],
+    "chipIds": [
+      "a16"
+    ],
+    "basePriceUSD": 1099,
+    "prices": {
+      "US": 1099,
+      "DE": 1328,
+      "UK": 1099,
+      "CA": 1603,
+      "AU": 1924,
+      "JP": 201500
+    },
+    "batteryHours": 29,
+    "display": "6.7-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "16",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-14",
+    "name": "iPhone 14",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2022-09-16",
+    "releaseHistory": [
+      "2021-09-24",
+      "2022-09-16"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 966,
+      "UK": 799,
+      "CA": 1166,
+      "AU": 1399,
+      "JP": 146500
+    },
+    "batteryHours": 20,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "16",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-14-plus",
+    "name": "iPhone 14 Plus",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2022-10-07",
+    "releaseHistory": [
+      "2022-10-07"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 899,
+    "prices": {
+      "US": 899,
+      "DE": 1086,
+      "UK": 899,
+      "CA": 1311,
+      "AU": 1574,
+      "JP": 164800
+    },
+    "batteryHours": 26,
+    "display": "6.7-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "16",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-13-pro",
+    "name": "iPhone 13 Pro",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2021-09-24",
+    "releaseHistory": [
+      "2020-10-23",
+      "2021-09-24"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 999,
+    "prices": {
+      "US": 999,
+      "DE": 1207,
+      "UK": 999,
+      "CA": 1457,
+      "AU": 1749,
+      "JP": 183100
+    },
+    "batteryHours": 22,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-13-pro-max",
+    "name": "iPhone 13 Pro Max",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2021-09-24",
+    "releaseHistory": [
+      "2020-11-13",
+      "2021-09-24"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 1099,
+    "prices": {
+      "US": 1099,
+      "DE": 1328,
+      "UK": 1099,
+      "CA": 1603,
+      "AU": 1924,
+      "JP": 201500
+    },
+    "batteryHours": 28,
+    "display": "6.7-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-13",
+    "name": "iPhone 13",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2021-09-24",
+    "releaseHistory": [
+      "2020-10-23",
+      "2021-09-24"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 966,
+      "UK": 799,
+      "CA": 1166,
+      "AU": 1399,
+      "JP": 146500
+    },
+    "batteryHours": 19,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 4,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-13-mini",
+    "name": "iPhone 13 mini",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2021-09-24",
+    "releaseHistory": [
+      "2020-11-13",
+      "2021-09-24"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 699,
+    "prices": {
+      "US": 699,
+      "DE": 845,
+      "UK": 699,
+      "CA": 1020,
+      "AU": 1224,
+      "JP": 128100
+    },
+    "batteryHours": 17,
+    "display": "5.4-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 4,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-se-3",
+    "name": "iPhone SE (3rd generation)",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2022-03-18",
+    "releaseHistory": [
+      "2020-04-24",
+      "2022-03-18"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 429,
+    "prices": {
+      "US": 429,
+      "DE": 518,
+      "UK": 429,
+      "CA": 626,
+      "AU": 751,
+      "JP": 78600
+    },
+    "batteryHours": 15,
+    "display": "4.7-inch Retina HD LCD",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 4,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-12-pro",
+    "name": "iPhone 12 Pro",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2020-10-23",
+    "releaseHistory": [
+      "2020-10-23"
+    ],
+    "chipIds": [
+      "a14"
+    ],
+    "basePriceUSD": 999,
+    "prices": {
+      "US": 999,
+      "DE": 1207,
+      "UK": 999,
+      "CA": 1457,
+      "AU": 1749,
+      "JP": 183100
+    },
+    "batteryHours": 17,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "14",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-12-pro-max",
+    "name": "iPhone 12 Pro Max",
+    "category": "pro",
+    "current": false,
+    "releaseDate": "2020-11-13",
+    "releaseHistory": [
+      "2020-11-13"
+    ],
+    "chipIds": [
+      "a14"
+    ],
+    "basePriceUSD": 1099,
+    "prices": {
+      "US": 1099,
+      "DE": 1328,
+      "UK": 1099,
+      "CA": 1603,
+      "AU": 1924,
+      "JP": 201500
+    },
+    "batteryHours": 20,
+    "display": "6.7-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 6,
+    "minOS": "14",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-12",
+    "name": "iPhone 12",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2020-10-23",
+    "releaseHistory": [
+      "2020-10-23"
+    ],
+    "chipIds": [
+      "a14"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 966,
+      "UK": 799,
+      "CA": 1166,
+      "AU": 1399,
+      "JP": 146500
+    },
+    "batteryHours": 17,
+    "display": "6.1-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 4,
+    "minOS": "14",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "iphone-12-mini",
+    "name": "iPhone 12 mini",
+    "category": "standard",
+    "current": false,
+    "releaseDate": "2020-11-13",
+    "releaseHistory": [
+      "2020-11-13"
+    ],
+    "chipIds": [
+      "a14"
+    ],
+    "basePriceUSD": 699,
+    "prices": {
+      "US": 699,
+      "DE": 845,
+      "UK": 699,
+      "CA": 1020,
+      "AU": 1224,
+      "JP": 128100
+    },
+    "batteryHours": 15,
+    "display": "5.4-inch Super Retina XDR OLED",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 4,
+    "minOS": "14",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  }
+]

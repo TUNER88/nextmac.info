@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import MobileDetail from "../../components/MobileDetail.astro";
+import { IPHONE_CATEGORY_LABELS, iphones } from "../../lib/data";
+import { evaluateBuyersGuide } from "../../lib/buyersGuide";
+
+export function getStaticPaths() {
+  return iphones.map((device) => ({
+    params: { slug: device.slug },
+    props: { device },
+  }));
+}
+
+const { device } = Astro.props;
+const verdict = evaluateBuyersGuide(device, new Date());
+---
+
+<BaseLayout
+  title={`${device.name} — Specs, Prices & Buyer's Guide | nextmac.info`}
+  description={`${verdict.status} — ${device.name} released ${device.releaseDate}. Specs, release history, and prices in the US, Germany, UK, Canada, Australia, and Japan.`}
+>
+  <MobileDetail device={device} family="iphone" categoryLabel={IPHONE_CATEGORY_LABELS[device.category]} osName="iOS" />
+</BaseLayout>

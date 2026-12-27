@@ -93,3 +93,53 @@ export type Mac = z.infer<typeof MacSchema>;
 export type Quantization = z.infer<typeof QuantizationSchema>;
 export type LLM = z.infer<typeof LlmSchema>;
 export type MacOSVersion = z.infer<typeof MacOSVersionSchema>;
+
+export const MobilePricesSchema = z.object({
+  US: z.number().int().positive(),
+  DE: z.number().int().positive(),
+  UK: z.number().int().positive(),
+  CA: z.number().int().positive(),
+  AU: z.number().int().positive(),
+  JP: z.number().int().positive(),
+});
+
+export const IPhoneCategorySchema = z.enum(["pro", "air", "standard", "foldable"]);
+export const IPadCategorySchema = z.enum(["ipad-pro", "ipad-air", "ipad", "ipad-mini"]);
+
+const MobileDeviceBaseSchema = z.object({
+  slug: z.string().min(1),
+  name: z.string().min(1),
+  current: z.boolean(),
+  releaseDate: IsoDateSchema,
+  releaseHistory: z.array(IsoDateSchema).min(1),
+  chipIds: z.array(z.string().min(1)).min(1),
+  basePriceUSD: z.number().int().positive(),
+  prices: MobilePricesSchema,
+  batteryHours: z.number().positive(),
+  display: z.string().min(1),
+  ports: z.array(z.string().min(1)).min(1),
+  ramGB: z.number().int().positive(),
+  minOS: z.string().min(1),
+  maxOS: z.string().min(1),
+  vintageStatus: VintageStatusSchema,
+  rumorNote: z.string().optional(),
+});
+
+export const IPhoneSchema = MobileDeviceBaseSchema.extend({
+  category: IPhoneCategorySchema,
+});
+
+export const IPadSchema = MobileDeviceBaseSchema.extend({
+  category: IPadCategorySchema,
+});
+
+export const IPhonesArraySchema = z.array(IPhoneSchema).min(1);
+export const IPadsArraySchema = z.array(IPadSchema).min(1);
+export const IOSArraySchema = MacOSArraySchema;
+export const IPadOSArraySchema = MacOSArraySchema;
+
+export type IPhone = z.infer<typeof IPhoneSchema>;
+export type IPad = z.infer<typeof IPadSchema>;
+export type IPhoneCategory = z.infer<typeof IPhoneCategorySchema>;
+export type IPadCategory = z.infer<typeof IPadCategorySchema>;
+export type MobileOSVersion = MacOSVersion;

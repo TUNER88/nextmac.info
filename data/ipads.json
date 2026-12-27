@@ -1,0 +1,734 @@
+[
+  {
+    "slug": "ipad-pro-11-m5",
+    "name": "iPad Pro 11\" (M5)",
+    "category": "ipad-pro",
+    "current": true,
+    "releaseDate": "2025-10-22",
+    "releaseHistory": [
+      "2021-05-21",
+      "2022-10-26",
+      "2024-05-15",
+      "2025-10-22"
+    ],
+    "chipIds": [
+      "m5"
+    ],
+    "basePriceUSD": 1199,
+    "prices": {
+      "US": 1199,
+      "DE": 1299,
+      "UK": 1199,
+      "CA": 1699,
+      "AU": 1999,
+      "JP": 209800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Ultra Retina XDR tandem OLED",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 12,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released October 22, 2025 with M5. Base Wi-Fi 256GB with standard glass."
+  },
+  {
+    "slug": "ipad-pro-13-m5",
+    "name": "iPad Pro 13\" (M5)",
+    "category": "ipad-pro",
+    "current": true,
+    "releaseDate": "2025-10-22",
+    "releaseHistory": [
+      "2021-05-21",
+      "2022-10-26",
+      "2024-05-15",
+      "2025-10-22"
+    ],
+    "chipIds": [
+      "m5"
+    ],
+    "basePriceUSD": 1499,
+    "prices": {
+      "US": 1499,
+      "DE": 1649,
+      "UK": 1499,
+      "CA": 2099,
+      "AU": 2599,
+      "JP": 269800
+    },
+    "batteryHours": 10,
+    "display": "13-inch Ultra Retina XDR tandem OLED",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 12,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released October 22, 2025 with M5. Base Wi-Fi 256GB with standard glass."
+  },
+  {
+    "slug": "ipad-air-11-m4",
+    "name": "iPad Air 11\" (M4)",
+    "category": "ipad-air",
+    "current": true,
+    "releaseDate": "2026-03-11",
+    "releaseHistory": [
+      "2022-03-18",
+      "2024-05-15",
+      "2025-03-12",
+      "2026-03-11"
+    ],
+    "chipIds": [
+      "m4"
+    ],
+    "basePriceUSD": 749,
+    "prices": {
+      "US": 749,
+      "DE": 799,
+      "UK": 749,
+      "CA": 999,
+      "AU": 1249,
+      "JP": 129800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 12,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released March 11, 2026 with M4 and 12GB unified memory. Starting Wi-Fi 128GB price."
+  },
+  {
+    "slug": "ipad-air-13-m4",
+    "name": "iPad Air 13\" (M4)",
+    "category": "ipad-air",
+    "current": true,
+    "releaseDate": "2026-03-11",
+    "releaseHistory": [
+      "2024-05-15",
+      "2025-03-12",
+      "2026-03-11"
+    ],
+    "chipIds": [
+      "m4"
+    ],
+    "basePriceUSD": 949,
+    "prices": {
+      "US": 949,
+      "DE": 999,
+      "UK": 949,
+      "CA": 1299,
+      "AU": 1599,
+      "JP": 169800
+    },
+    "batteryHours": 10,
+    "display": "13-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 12,
+    "minOS": "26",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Released March 11, 2026 with M4 and 12GB unified memory. Starting Wi-Fi 128GB price."
+  },
+  {
+    "slug": "ipad-a16",
+    "name": "iPad (A16)",
+    "category": "ipad",
+    "current": true,
+    "releaseDate": "2025-03-12",
+    "releaseHistory": [
+      "2021-09-24",
+      "2022-10-26",
+      "2025-03-12"
+    ],
+    "chipIds": [
+      "a16"
+    ],
+    "basePriceUSD": 449,
+    "prices": {
+      "US": 449,
+      "DE": 499,
+      "UK": 429,
+      "CA": 649,
+      "AU": 749,
+      "JP": 74800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 6,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "11th-generation iPad, released March 2025 with the A16 chip and 128GB starting storage."
+  },
+  {
+    "slug": "ipad-mini-a20-pro",
+    "name": "iPad mini (A20 Pro)",
+    "category": "ipad-mini",
+    "current": true,
+    "releaseDate": "2026-11-06",
+    "releaseHistory": [
+      "2021-09-24",
+      "2024-10-23",
+      "2026-11-06"
+    ],
+    "chipIds": [
+      "a20-pro"
+    ],
+    "basePriceUSD": 699,
+    "prices": {
+      "US": 699,
+      "DE": 749,
+      "UK": 699,
+      "CA": 949,
+      "AU": 1099,
+      "JP": 119800
+    },
+    "batteryHours": 10,
+    "display": "8.5-inch Super Retina XDR OLED",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 12,
+    "minOS": "27",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Announced October 26, 2026 and released November 6, 2026 with an 8.5-inch OLED display, A20 Pro, and IP67 resistance."
+  },
+  {
+    "slug": "ipad-pro-11-m4",
+    "name": "iPad Pro 11\" (M4)",
+    "category": "ipad-pro",
+    "current": false,
+    "releaseDate": "2024-05-15",
+    "releaseHistory": [
+      "2022-10-26",
+      "2024-05-15"
+    ],
+    "chipIds": [
+      "m4"
+    ],
+    "basePriceUSD": 999,
+    "prices": {
+      "US": 999,
+      "DE": 1082,
+      "UK": 999,
+      "CA": 1416,
+      "AU": 1666,
+      "JP": 174800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Ultra Retina XDR tandem OLED",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 8,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-pro-13-m4",
+    "name": "iPad Pro 13\" (M4)",
+    "category": "ipad-pro",
+    "current": false,
+    "releaseDate": "2024-05-15",
+    "releaseHistory": [
+      "2022-10-26",
+      "2024-05-15"
+    ],
+    "chipIds": [
+      "m4"
+    ],
+    "basePriceUSD": 1299,
+    "prices": {
+      "US": 1299,
+      "DE": 1407,
+      "UK": 1299,
+      "CA": 1841,
+      "AU": 2166,
+      "JP": 227300
+    },
+    "batteryHours": 10,
+    "display": "13-inch Ultra Retina XDR tandem OLED",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 8,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-pro-11-m2",
+    "name": "iPad Pro 11\" (4th generation, M2)",
+    "category": "ipad-pro",
+    "current": false,
+    "releaseDate": "2022-10-26",
+    "releaseHistory": [
+      "2021-05-21",
+      "2022-10-26"
+    ],
+    "chipIds": [
+      "m2"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 866,
+      "UK": 799,
+      "CA": 1132,
+      "AU": 1332,
+      "JP": 139800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Liquid Retina LCD",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 8,
+    "minOS": "16",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-pro-12-9-m2",
+    "name": "iPad Pro 12.9\" (6th generation, M2)",
+    "category": "ipad-pro",
+    "current": false,
+    "releaseDate": "2022-10-26",
+    "releaseHistory": [
+      "2021-05-21",
+      "2022-10-26"
+    ],
+    "chipIds": [
+      "m2"
+    ],
+    "basePriceUSD": 1099,
+    "prices": {
+      "US": 1099,
+      "DE": 1191,
+      "UK": 1099,
+      "CA": 1557,
+      "AU": 1832,
+      "JP": 192300
+    },
+    "batteryHours": 10,
+    "display": "12.9-inch Liquid Retina XDR mini-LED",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 8,
+    "minOS": "16",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-pro-11-m1",
+    "name": "iPad Pro 11\" (3rd generation, M1)",
+    "category": "ipad-pro",
+    "current": false,
+    "releaseDate": "2021-05-21",
+    "releaseHistory": [
+      "2020-03-25",
+      "2021-05-21"
+    ],
+    "chipIds": [
+      "m1"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 866,
+      "UK": 799,
+      "CA": 1132,
+      "AU": 1332,
+      "JP": 139800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Liquid Retina LCD",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 8,
+    "minOS": "14",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-pro-12-9-m1",
+    "name": "iPad Pro 12.9\" (5th generation, M1)",
+    "category": "ipad-pro",
+    "current": false,
+    "releaseDate": "2021-05-21",
+    "releaseHistory": [
+      "2020-03-25",
+      "2021-05-21"
+    ],
+    "chipIds": [
+      "m1"
+    ],
+    "basePriceUSD": 1099,
+    "prices": {
+      "US": 1099,
+      "DE": 1191,
+      "UK": 1099,
+      "CA": 1557,
+      "AU": 1832,
+      "JP": 192300
+    },
+    "batteryHours": 10,
+    "display": "12.9-inch Liquid Retina XDR mini-LED",
+    "ports": [
+      "Thunderbolt / USB 4"
+    ],
+    "ramGB": 8,
+    "minOS": "14",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-air-11-m3",
+    "name": "iPad Air 11\" (M3)",
+    "category": "ipad-air",
+    "current": false,
+    "releaseDate": "2025-03-12",
+    "releaseHistory": [
+      "2024-05-15",
+      "2025-03-12"
+    ],
+    "chipIds": [
+      "m3"
+    ],
+    "basePriceUSD": 599,
+    "prices": {
+      "US": 599,
+      "DE": 649,
+      "UK": 599,
+      "CA": 849,
+      "AU": 999,
+      "JP": 104800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-air-13-m3",
+    "name": "iPad Air 13\" (M3)",
+    "category": "ipad-air",
+    "current": false,
+    "releaseDate": "2025-03-12",
+    "releaseHistory": [
+      "2024-05-15",
+      "2025-03-12"
+    ],
+    "chipIds": [
+      "m3"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 866,
+      "UK": 799,
+      "CA": 1132,
+      "AU": 1332,
+      "JP": 139800
+    },
+    "batteryHours": 10,
+    "display": "13-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-air-11-m2",
+    "name": "iPad Air 11\" (M2)",
+    "category": "ipad-air",
+    "current": false,
+    "releaseDate": "2024-05-15",
+    "releaseHistory": [
+      "2022-03-18",
+      "2024-05-15"
+    ],
+    "chipIds": [
+      "m2"
+    ],
+    "basePriceUSD": 599,
+    "prices": {
+      "US": 599,
+      "DE": 649,
+      "UK": 599,
+      "CA": 849,
+      "AU": 999,
+      "JP": 104800
+    },
+    "batteryHours": 10,
+    "display": "11-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 8,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-air-13-m2",
+    "name": "iPad Air 13\" (M2)",
+    "category": "ipad-air",
+    "current": false,
+    "releaseDate": "2024-05-15",
+    "releaseHistory": [
+      "2024-05-15"
+    ],
+    "chipIds": [
+      "m2"
+    ],
+    "basePriceUSD": 799,
+    "prices": {
+      "US": 799,
+      "DE": 866,
+      "UK": 799,
+      "CA": 1132,
+      "AU": 1332,
+      "JP": 139800
+    },
+    "batteryHours": 10,
+    "display": "13-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 8,
+    "minOS": "17",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-air-5",
+    "name": "iPad Air (5th generation, M1)",
+    "category": "ipad-air",
+    "current": false,
+    "releaseDate": "2022-03-18",
+    "releaseHistory": [
+      "2020-10-23",
+      "2022-03-18"
+    ],
+    "chipIds": [
+      "m1"
+    ],
+    "basePriceUSD": 599,
+    "prices": {
+      "US": 599,
+      "DE": 649,
+      "UK": 599,
+      "CA": 849,
+      "AU": 999,
+      "JP": 104800
+    },
+    "batteryHours": 10,
+    "display": "10.9-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 8,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-air-4",
+    "name": "iPad Air (4th generation)",
+    "category": "ipad-air",
+    "current": false,
+    "releaseDate": "2020-10-23",
+    "releaseHistory": [
+      "2020-10-23"
+    ],
+    "chipIds": [
+      "a14"
+    ],
+    "basePriceUSD": 599,
+    "prices": {
+      "US": 599,
+      "DE": 649,
+      "UK": 599,
+      "CA": 849,
+      "AU": 999,
+      "JP": 104800
+    },
+    "batteryHours": 10,
+    "display": "10.9-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 4,
+    "minOS": "14",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-10",
+    "name": "iPad (10th generation)",
+    "category": "ipad",
+    "current": false,
+    "releaseDate": "2022-10-26",
+    "releaseHistory": [
+      "2021-09-24",
+      "2022-10-26"
+    ],
+    "chipIds": [
+      "a14"
+    ],
+    "basePriceUSD": 449,
+    "prices": {
+      "US": 449,
+      "DE": 486,
+      "UK": 449,
+      "CA": 636,
+      "AU": 749,
+      "JP": 78600
+    },
+    "batteryHours": 10,
+    "display": "10.9-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 4,
+    "minOS": "16",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-9",
+    "name": "iPad (9th generation)",
+    "category": "ipad",
+    "current": false,
+    "releaseDate": "2021-09-24",
+    "releaseHistory": [
+      "2020-09-18",
+      "2021-09-24"
+    ],
+    "chipIds": [
+      "a13"
+    ],
+    "basePriceUSD": 329,
+    "prices": {
+      "US": 329,
+      "DE": 356,
+      "UK": 329,
+      "CA": 466,
+      "AU": 549,
+      "JP": 57600
+    },
+    "batteryHours": 10,
+    "display": "10.2-inch Retina LCD",
+    "ports": [
+      "Lightning"
+    ],
+    "ramGB": 3,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-mini-a17-pro",
+    "name": "iPad mini (A17 Pro)",
+    "category": "ipad-mini",
+    "current": false,
+    "releaseDate": "2024-10-23",
+    "releaseHistory": [
+      "2021-09-24",
+      "2024-10-23"
+    ],
+    "chipIds": [
+      "a17-pro"
+    ],
+    "basePriceUSD": 499,
+    "prices": {
+      "US": 499,
+      "DE": 541,
+      "UK": 499,
+      "CA": 707,
+      "AU": 832,
+      "JP": 87300
+    },
+    "batteryHours": 10,
+    "display": "8.3-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 8,
+    "minOS": "18",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  },
+  {
+    "slug": "ipad-mini-6",
+    "name": "iPad mini (6th generation)",
+    "category": "ipad-mini",
+    "current": false,
+    "releaseDate": "2021-09-24",
+    "releaseHistory": [
+      "2021-09-24"
+    ],
+    "chipIds": [
+      "a15"
+    ],
+    "basePriceUSD": 499,
+    "prices": {
+      "US": 499,
+      "DE": 541,
+      "UK": 499,
+      "CA": 707,
+      "AU": 832,
+      "JP": 87300
+    },
+    "batteryHours": 10,
+    "display": "8.3-inch Liquid Retina LCD",
+    "ports": [
+      "USB-C"
+    ],
+    "ramGB": 4,
+    "minOS": "15",
+    "maxOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued. Launch price shown. Regional prices are the US launch price scaled by the current Apple Store regional-to-US ratio, not verified historical launch prices."
+  }
+]

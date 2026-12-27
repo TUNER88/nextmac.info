@@ -1,4 +1,4 @@
-name: Watch Apple Releases & macOS Lifecycle
+name: Watch Apple Releases & OS Lifecycle
 
 on:
   workflow_dispatch:
@@ -25,7 +25,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Sync macOS versions & check Apple Newsroom RSS
+      - name: Sync macOS, iOS, and iPadOS & check Apple Newsroom RSS
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -34,12 +34,12 @@ jobs:
       - name: Validate datasets
         run: npm run validate
 
-      - name: Commit macOS updates if any
+      - name: Commit OS lifecycle updates if any
         run: |
-          if ! git diff --quiet data/macos.json; then
+          if ! git diff --quiet data/macos.json data/ios.json data/ipados.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/macos.json
-            git commit -m "chore(data): sync macOS lifecycle from endoflife.date"
+            git add data/macos.json data/ios.json data/ipados.json
+            git commit -m "chore(data): sync OS lifecycle from endoflife.date"
             git push
           fi

@@ -16,11 +16,11 @@ const navLinks = [
   { href: "/picker", label: "Mac Picker" },
   { href: "/ai", label: "Local AI" },
   { href: "/compare", label: "Compare" },
-  { href: "/macos", label: "macOS & Vintage" },
+  { href: "/macos", label: "OS & Lifecycle" },
 ];
 
 function isActive(href: string): boolean {
-  if (href === "/") return currentPath === "/" || currentPath.startsWith("/mac/");
+  if (href === "/") return currentPath === "/" || currentPath.startsWith("/mac/") || currentPath.startsWith("/ipad/") || currentPath.startsWith("/iphone/");
   return currentPath === href || currentPath.startsWith(href + "/");
 }
 ---
@@ -71,14 +71,14 @@ function isActive(href: string): boolean {
   </head>
   <body class="min-h-screen flex flex-col">
     <header class="sticky top-0 z-40 border-b border-zinc-200/80 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-        <a href="/" class="flex items-center gap-2.5 font-semibold tracking-tight text-zinc-900 dark:text-white shrink-0">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 min-h-16 flex items-center justify-between gap-2 sm:gap-4">
+        <a href="/" class="flex items-center gap-2 font-semibold tracking-tight text-zinc-900 dark:text-white shrink-0 min-h-11">
           <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-sm font-bold">
             M
           </span>
           <span class="text-base">nextmac<span class="text-zinc-400 font-normal">.info</span></span>
         </a>
-        <nav aria-label="Primary" class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1">
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-1 py-1">
           {navLinks.map((link) => (
             <a
               href={link.href}
@@ -93,12 +93,13 @@ function isActive(href: string): boolean {
             </a>
           ))}
         </nav>
+        <div class="flex items-center gap-2 shrink-0">
         <label class="shrink-0 flex items-center gap-1.5 text-xs text-zinc-500 dark:text-zinc-400">
           <span class="sr-only">Market</span>
           <select
             id="market-select"
             aria-label="Market and currency"
-            class="rounded-full border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-2.5 py-1.5 text-xs font-medium text-zinc-800 dark:text-zinc-100"
+            class="min-h-11 rounded-full border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-2.5 py-2 text-base sm:text-sm font-medium text-zinc-800 dark:text-zinc-100"
           >
             <option value="US">US · USD</option>
             <option value="DE">DE · EUR</option>
@@ -108,7 +109,38 @@ function isActive(href: string): boolean {
             <option value="JP">JP · JPY</option>
           </select>
         </label>
+        <button
+          id="nav-toggle"
+          type="button"
+          class="md:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900"
+          aria-controls="mobile-nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <span class="sr-only">Menu</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        </div>
       </div>
+      <nav id="mobile-nav" aria-label="Mobile" class="md:hidden hidden border-t border-zinc-200 dark:border-zinc-800 px-4 py-3">
+        <div class="flex flex-col gap-1">
+          {navLinks.map((link) => (
+            <a
+              href={link.href}
+              class:list={[
+                "min-h-11 flex items-center px-3 rounded-xl text-base font-medium",
+                isActive(link.href)
+                  ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
+                  : "text-zinc-700 dark:text-zinc-200",
+              ]}
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      </nav>
     </header>
 
     <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12">
@@ -118,7 +150,7 @@ function isActive(href: string): boolean {
     <footer class="border-t border-zinc-200 dark:border-zinc-800 mt-16">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-zinc-500 dark:text-zinc-400">
         <div>
-          <p class="font-medium text-zinc-700 dark:text-zinc-300">nextmac.info — Independent Mac Buying &amp; Upgrade Guide</p>
+          <p class="font-medium text-zinc-700 dark:text-zinc-300">nextmac.info — Independent Apple Buying &amp; Upgrade Guide</p>
           <p class="mt-1">Not affiliated with Apple Inc. Benchmarks, refresh cycles, and local AI estimates are rebuilt daily.</p>
         </div>
         <div class="flex flex-wrap gap-4">
@@ -126,7 +158,7 @@ function isActive(href: string): boolean {
           <a href="/picker" class="hover:text-zinc-900 dark:hover:text-white">Picker</a>
           <a href="/ai" class="hover:text-zinc-900 dark:hover:text-white">Local AI</a>
           <a href="/compare" class="hover:text-zinc-900 dark:hover:text-white">Compare</a>
-          <a href="/macos" class="hover:text-zinc-900 dark:hover:text-white">macOS</a>
+          <a href="/macos" class="hover:text-zinc-900 dark:hover:text-white">OS &amp; Lifecycle</a>
         </div>
       </div>
     </footer>
@@ -141,6 +173,15 @@ function isActive(href: string): boolean {
           if (isMarketId(select.value)) setMarket(select.value);
         });
       }
+    </script>
+  <script>
+      const toggle = document.getElementById("nav-toggle");
+      const menu = document.getElementById("mobile-nav");
+      toggle?.addEventListener("click", () => {
+        const open = menu?.classList.toggle("hidden") === false;
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
     </script>
   </body>
 </html>

@@ -1,0 +1,138 @@
+---
+import PriceTag from "./PriceTag.astro";
+import { StatusBadge, statusBarColor } from "./StatusBadge";
+import { getChip } from "../lib/data";
+import { evaluateBuyersGuide } from "../lib/buyersGuide";
+import type { IPad, IPhone } from "../lib/schemas";
+
+interface Props {
+  device: IPad | IPhone;
+  family: "ipad" | "iphone";
+  categoryLabel: string;
+  osName: string;
+}
+
+const { device, family, categoryLabel, osName } = Astro.props;
+const chips = device.chipIds.map((id) => getChip(id));
+const verdict = evaluateBuyersGuide(device, new Date());
+const sortedHistory = [...device.releaseHistory].sort().reverse();
+const familyLabel = family === "ipad" ? "iPad" : "iPhone";
+---
+
+<nav class="text-xs text-zinc-500 dark:text-zinc-400 mb-6">
+  <a href="/" class="hover:text-zinc-900 dark:hover:text-white">Buyer's Guide</a>
+  <span class="mx-2">/</span>
+  <span>{familyLabel}</span>
+  <span class="mx-2">/</span>
+  <span class="text-zinc-900 dark:text-white font-medium">{device.name}</span>
+</nav>
+
+<section class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-5 sm:p-8 mb-8">
+  <div class="flex flex-wrap items-start justify-between gap-4">
+    <div>
+      <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500">{categoryLabel}</p>
+      <h1 class="mt-1 text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-white">{device.name}</h1>
+      <p class="mt-2 text-zinc-600 dark:text-zinc-400 max-w-2xl">{verdict.summary}</p>
+    </div>
+    <StatusBadge status={verdict.status} size="md" />
+  </div>
+
+  <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+    <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/70 p-4">
+      <div class="text-xs text-zinc-500">Starting Price</div>
+      <div class="text-lg sm:text-xl font-bold mt-1"><PriceTag mac={device} showTaxNote /></div>
+    </div>
+    <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/70 p-4">
+      <div class="text-xs text-zinc-500">Days Since Release</div>
+      <div class="text-xl font-bold mt-1">{verdict.daysSinceRelease} days</div>
+    </div>
+    <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/70 p-4">
+      <div class="text-xs text-zinc-500">Average Cycle</div>
+      <div class="text-xl font-bold mt-1">{verdict.averageCycleDays} days</div>
+    </div>
+    <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/70 p-4">
+      <div class="text-xs text-zinc-500">Video Playback</div>
+      <div class="text-xl font-bold mt-1">{device.batteryHours} hrs</div>
+    </div>
+  </div>
+
+  <div class="mt-6">
+    <div class="flex justify-between text-xs text-zinc-500 mb-1.5">
+      <span>Product cycle progress</span>
+      <span>{verdict.cycleProgressPct}%</span>
+    </div>
+    <div class="h-2.5 w-full rounded-full bg-zinc-100 dark:bg-zinc-800 overflow-hidden">
+      <div class={`h-full rounded-full ${statusBarColor(verdict.status)}`} style={`width: ${Math.max(4, verdict.cycleProgressPct)}%`} />
+    </div>
+  </div>
+
+  {device.rumorNote && (
+    <div class="mt-6 rounded-xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200 dark:border-zinc-700 p-4 text-sm text-zinc-700 dark:text-zinc-300">
+      <strong>Note:</strong> {device.rumorNote}
+    </div>
+  )}
+
+  <div class="mt-6 flex flex-wrap gap-3">
+    <a
+      href={`/compare?family=${family}&target=${device.slug}`}
+      class="inline-flex min-h-11 items-center px-4 py-2 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-sm font-semibold hover:opacity-90"
+    >
+      Compare against your current {familyLabel}
+    </a>
+    <a
+      href="/macos"
+      class="inline-flex min-h-11 items-center px-4 py-2 rounded-full border border-zinc-300 dark:border-zinc-700 text-sm font-semibold hover:bg-zinc-100 dark:hover:bg-zinc-800"
+    >
+      OS &amp; lifecycle
+    </a>
+  </div>
+</section>
+
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+  <section class="lg:col-span-2 rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-5 sm:p-6">
+    <h2 class="text-lg font-semibold text-zinc-900 dark:text-white mb-4">Specs</h2>
+    <dl class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+      <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/60 p-3">
+        <dt class="text-xs text-zinc-500">Display</dt>
+        <dd class="mt-1 font-medium">{device.display}</dd>
+      </div>
+      <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/60 p-3">
+        <dt class="text-xs text-zinc-500">Memory</dt>
+        <dd class="mt-1 font-medium">{device.ramGB} GB</dd>
+      </div>
+      <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/60 p-3">
+        <dt class="text-xs text-zinc-500">Chip</dt>
+        <dd class="mt-1 font-medium">{chips.map((c) => c.name.replace("Apple ", "")).join(", ")}</dd>
+      </div>
+      <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/60 p-3">
+        <dt class="text-xs text-zinc-500">Geekbench 6</dt>
+        <dd class="mt-1 font-medium">{chips[0].geekbenchSingle.toLocaleString()} single · {chips[0].geekbenchMulti.toLocaleString()} multi</dd>
+      </div>
+    </dl>
+
+    <div class="mt-6 pt-5 border-t border-zinc-100 dark:border-zinc-800">
+      <h3 class="text-sm font-semibold text-zinc-900 dark:text-white mb-2">Ports &amp; Connectivity</h3>
+      <div class="flex flex-wrap gap-2">
+        {device.ports.map((p) => (
+          <span class="px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-xs font-medium">{p}</span>
+        ))}
+      </div>
+      <p class="mt-4 text-xs text-zinc-500">
+        Ships with {osName} {device.minOS} · Supports up to {osName} {device.maxOS}
+      </p>
+    </div>
+  </section>
+
+  <section class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-5 sm:p-6">
+    <h2 class="text-lg font-semibold text-zinc-900 dark:text-white mb-4">Release History</h2>
+    <ol class="relative border-l border-zinc-200 dark:border-zinc-800 ml-2 space-y-4">
+      {sortedHistory.map((date, idx) => (
+        <li class="ml-4">
+          <span class={`absolute -left-1.5 mt-1.5 h-3 w-3 rounded-full border-2 border-white dark:border-zinc-900 ${idx === 0 ? "bg-emerald-500" : "bg-zinc-400 dark:border-zinc-600"}`} />
+          <div class="text-sm font-semibold font-mono text-zinc-900 dark:text-white">{date}</div>
+          <div class="text-xs text-zinc-500">{idx === 0 ? "Latest release" : "Previous generation"}</div>
+        </li>
+      ))}
+    </ol>
+  </section>
+</div>

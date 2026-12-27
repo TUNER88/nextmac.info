@@ -1,7 +1,16 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import BuyersGuideGrid, { type MacGuideItem } from "../components/BuyersGuideGrid";
-import { CATEGORY_LABELS, currentMacs, getChip } from "../lib/data";
+import BuyersGuideHub, { type MobileGuideItem } from "../components/BuyersGuideHub";
+import type { MacGuideItem } from "../components/BuyersGuideGrid";
+import {
+  CATEGORY_LABELS,
+  IPAD_CATEGORY_LABELS,
+  IPHONE_CATEGORY_LABELS,
+  currentIPads,
+  currentIPhones,
+  currentMacs,
+  getChip,
+} from "../lib/data";
 import { evaluateBuyersGuide } from "../lib/buyersGuide";
 
 const buildDate = new Date();
@@ -12,40 +21,72 @@ const items: MacGuideItem[] = currentMacs.map((mac) => ({
   categoryLabel: CATEGORY_LABELS[mac.category],
 }));
 
-const buyNowCount = items.filter((i) => i.verdict.status === "Buy Now").length;
+const ipadItems: MobileGuideItem[] = currentIPads.map((device) => ({
+  slug: device.slug,
+  name: device.name,
+  category: device.category,
+  categoryLabel: IPAD_CATEGORY_LABELS[device.category],
+  family: "ipad",
+  releaseDate: device.releaseDate,
+  prices: device.prices,
+  basePriceUSD: device.basePriceUSD,
+  rumorNote: device.rumorNote,
+  display: device.display,
+  ramGB: device.ramGB,
+  chips: device.chipIds.map((id) => getChip(id)),
+  verdict: evaluateBuyersGuide(device, buildDate),
+}));
+
+const iphoneItems: MobileGuideItem[] = currentIPhones.map((device) => ({
+  slug: device.slug,
+  name: device.name,
+  category: device.category,
+  categoryLabel: IPHONE_CATEGORY_LABELS[device.category],
+  family: "iphone",
+  releaseDate: device.releaseDate,
+  prices: device.prices,
+  basePriceUSD: device.basePriceUSD,
+  rumorNote: device.rumorNote,
+  display: device.display,
+  ramGB: device.ramGB,
+  chips: device.chipIds.map((id) => getChip(id)),
+  verdict: evaluateBuyersGuide(device, buildDate),
+}));
+
+const buyNowCount = [...items, ...ipadItems, ...iphoneItems].filter((i) => i.verdict.status === "Buy Now").length;
 const buildDateStr = buildDate.toISOString().slice(0, 10);
 ---
 
 <BaseLayout
-  title="Mac Buyer's Guide — Should You Buy a Mac Now or Wait? | nextmac.info"
-  description="Live Apple Mac Buyer's Guide tracking release cycles, M5 & M6 benchmarks, local AI compatibility, and macOS support across every current Mac."
+  title="Apple Buyer's Guide — Mac, iPad & iPhone: Buy Now or Wait? | nextmac.info"
+  description="Live Apple Buyer's Guide for Mac, iPad, and iPhone. Track release cycles, Geekbench 6 benchmarks, six-market prices, and OS support before you buy."
 >
-  <section class="mb-10">
+  <section class="mb-8 sm:mb-10">
     <div class="inline-flex items-center gap-2 rounded-full border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 px-3 py-1 text-xs font-medium text-zinc-600 dark:text-zinc-400 mb-4">
       <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
-      Updated {buildDateStr} · {buyNowCount} Mac lines rated Buy Now
+      Updated {buildDateStr} · {buyNowCount} current models rated Buy Now
     </div>
     <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-zinc-900 dark:text-white">
-      Should you buy a Mac now, or wait?
+      Should you buy now, or wait?
     </h1>
     <p class="mt-3 max-w-2xl text-base sm:text-lg text-zinc-600 dark:text-zinc-400">
-      Track Apple's exact refresh cycles, compare upgrades from Intel or older M-series Macs, and calculate local LLM speed before you spend a dollar.
+      Track Apple's refresh cycles for Mac, iPad, and iPhone, compare upgrades, and check prices in six markets before you spend.
     </p>
     <div class="mt-6 flex flex-wrap gap-3">
       <a
         href="/picker"
-        class="px-5 py-2.5 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-sm font-semibold hover:opacity-90 transition-opacity"
+        class="inline-flex min-h-11 items-center px-5 py-2.5 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-sm font-semibold hover:opacity-90 transition-opacity"
       >
         Find your ideal Mac →
       </a>
       <a
         href="/ai"
-        class="px-5 py-2.5 rounded-full border border-zinc-300 dark:border-zinc-700 text-sm font-semibold hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors"
+        class="inline-flex min-h-11 items-center px-5 py-2.5 rounded-full border border-zinc-300 dark:border-zinc-700 text-sm font-semibold hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors"
       >
         Local AI Calculator
       </a>
     </div>
   </section>
 
-  <BuyersGuideGrid client:load items={items} />
+  <BuyersGuideHub client:load macItems={items} ipadItems={ipadItems} iphoneItems={iphoneItems} />
 </BaseLayout>

@@ -58,7 +58,7 @@ export default function MacosTracker({ macs, macosVersions }: Props) {
           placeholder="Search Mac model or year (e.g. M1, 2019, Studio)..."
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="w-full sm:max-w-sm rounded-xl border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-3.5 py-2 text-sm"
+          className="w-full sm:max-w-sm min-h-11 rounded-xl border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-3.5 py-2 text-base"
         />
         <div className="flex flex-wrap gap-2">
           {([
@@ -70,7 +70,7 @@ export default function MacosTracker({ macs, macosVersions }: Props) {
               key={id}
               type="button"
               onClick={() => setFamilyFilter(id)}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors cursor-pointer ${
+              className={`min-h-11 px-3.5 py-2 rounded-full text-sm font-semibold transition-colors cursor-pointer ${
                 familyFilter === id
                   ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
                   : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300"
@@ -84,7 +84,7 @@ export default function MacosTracker({ macs, macosVersions }: Props) {
               key={st}
               type="button"
               onClick={() => setStatusFilter(st)}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold capitalize transition-colors cursor-pointer ${
+              className={`min-h-11 px-3.5 py-2 rounded-full text-sm font-semibold capitalize transition-colors cursor-pointer ${
                 statusFilter === st
                   ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
                   : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300"
@@ -96,7 +96,48 @@ export default function MacosTracker({ macs, macosVersions }: Props) {
         </div>
       </div>
 
-      <div className="overflow-x-auto rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70">
+      <div className="md:hidden space-y-3">
+        {filtered.map((mac) => {
+          const minOs = macosMap.get(mac.minMacOS);
+          const maxOs = macosMap.get(mac.maxMacOS);
+          return (
+            <article key={mac.slug} className="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-4">
+              <div className="flex items-start justify-between gap-3">
+                <div className="font-semibold text-zinc-900 dark:text-white">
+                  {mac.current ? (
+                    <a href={"/mac/" + mac.slug} className="hover:text-blue-600">{mac.name}</a>
+                  ) : mac.name}
+                </div>
+                <span className={"inline-flex px-2.5 py-0.5 rounded-full text-xs font-semibold capitalize " + STATUS_BADGE[mac.vintageStatus]}>
+                  {mac.vintageStatus}
+                </span>
+              </div>
+              <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
+                <div>
+                  <dt className="text-xs text-zinc-500">Released</dt>
+                  <dd className="font-mono">{mac.releaseDate.slice(0, 4)}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-zinc-500">Original OS</dt>
+                  <dd>macOS {mac.minMacOS} {minOs?.codename ?? ""}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-zinc-500">Latest supported</dt>
+                  <dd>macOS {mac.maxMacOS} {maxOs?.codename ?? ""}</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-zinc-500">Security updates</dt>
+                  <dd className={maxOs?.supported ? "text-emerald-700 dark:text-emerald-400 font-medium" : "text-rose-600 dark:text-rose-400 font-medium"}>
+                    {maxOs?.supported ? "Active (est. " + estimateHorizon(mac) + ")" : estimateHorizon(mac)}
+                  </dd>
+                </div>
+              </dl>
+            </article>
+          );
+        })}
+      </div>
+
+      <div className="hidden md:block overflow-x-auto rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70">
         <table className="w-full text-left text-sm">
           <thead className="border-b border-zinc-200 dark:border-zinc-800 text-xs uppercase tracking-wider text-zinc-500 bg-zinc-50/70 dark:bg-zinc-900">
             <tr>
