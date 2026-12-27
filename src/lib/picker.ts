@@ -1,5 +1,6 @@
 import type { Chip, Mac } from "./schemas";
 import { evaluateBuyersGuide, type BuyersGuideVerdict } from "./buyersGuide";
+import { convertUsdEstimate, priceFor, type MarketId } from "./markets";
 
 export type Workload =
   | "everyday"
@@ -17,6 +18,7 @@ export interface PickerInput {
   portability: Portability;
   externalMonitors: 0 | 1 | 2 | 3;
   budgetUSD: number;
+  market?: MarketId;
   localAi: LocalAiInterest;
   storage: StorageNeed;
 }
@@ -29,6 +31,7 @@ export interface PickerRecommendation {
   minSsdGB: number;
   recommendedSsdGB: number;
   estimatedPriceUSD: number;
+  estimatedPrice: number;
   score: number;
   verdict: BuyersGuideVerdict;
   reasons: string[];
@@ -49,6 +52,7 @@ export function recommendMacs(
   chipsById: Map<string, Chip>,
   now: Date = new Date()
 ): PickerRecommendation[] {
+  const market: MarketId = input.market ?? "US";
   const activeMacs = currentMacs.filter(
     (m) => m.current && !(m.rumorNote && /discontinued/i.test(m.rumorNote))
   );
@@ -199,13 +203,18 @@ export function recommendMacs(
       const baseRam = Math.min(...chip.ramOptionsGB);
       const ramExtraSteps = Math.max(0, Math.round((recommendedRamGB - baseRam) / 16));
       const estimatedPriceUSD = mac.basePriceUSD + tierBump + Math.min(ramExtraSteps, 4) * 200;
+      const regionalBase = priceFor(mac, market);
+      const estimatedPrice = convertUsdEstimate(estimatedPriceUSD, mac, market);
+      void regionalBase;
 
-      if (estimatedPriceUSD <= input.budgetUSD) {
+      if (estimatedPrice <= input.budgetUSD) {
         score += 18;
-      } else if (estimatedPriceUSD <= input.budgetUSD * 1.15) {
+      } else if (estimatedPrice <= input.budgetUSD * 1.15) {
         score += 4;
       } else {
-        score -= Math.min(45, Math.round((estimatedPriceUSD - input.budgetUSD) / 100));
+        const over = estimatedPrice - input.budgetUSD;
+        const unit = market === "JP" ? 15000 : 100;
+        score -= Math.min(45, Math.round(over / unit));
       }
 
       // Slight preference for fresh Buyer's Guide status
@@ -223,6 +232,7 @@ export function recommendMacs(
         minSsdGB,
         recommendedSsdGB,
         estimatedPriceUSD,
+        estimatedPrice,
         score,
         verdict,
         reasons: reasons.slice(0, 3),

@@ -1,5 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import type { Chip, LLM, Mac, Quantization } from "../lib/schemas";
+import { useMarket } from "../lib/useMarket";
+import { MARKETS, formatPrice, priceFor } from "../lib/markets";
 import {
   bestQuantizationForMac,
   calculateOsHeadroomGB,
@@ -15,6 +17,7 @@ interface Props {
 const QUANTS: Quantization[] = ["Q4_K_M", "Q8_0", "FP16"];
 
 export default function LlmCalculator({ chips, macs, llms }: Props) {
+  const market = useMarket();
   const appleChips = useMemo(
     () => chips.filter((c) => c.family !== "Intel"),
     [chips]
@@ -325,6 +328,9 @@ export default function LlmCalculator({ chips, macs, llms }: Props) {
                   <div>
                     <div className="text-xs font-medium text-zinc-500">{chip.name}</div>
                     <div className="font-semibold text-zinc-900 dark:text-white mt-0.5">{mac.name}</div>
+                    <div className="text-xs text-zinc-500 mt-0.5">
+                      From {formatPrice(priceFor(mac, market), market)} · {MARKETS[market].taxNote}
+                    </div>
                     <div className="mt-2 flex flex-wrap gap-2 text-xs">
                       <span className="px-2 py-0.5 rounded bg-zinc-100 dark:bg-zinc-800 font-medium">
                         Min {ram} GB RAM

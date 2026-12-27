@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import type { Chip, Mac } from "../lib/schemas";
 import {
   recommendMacs,
@@ -9,6 +9,8 @@ import {
   type Workload,
 } from "../lib/picker";
 import { StatusBadge } from "./StatusBadge";
+import { useMarket } from "../lib/useMarket";
+import { MARKETS, formatPrice } from "../lib/markets";
 
 interface Props {
   macs: Mac[];
@@ -43,6 +45,8 @@ const STORAGE_LEVELS: { id: StorageNeed; label: string }[] = [
 ];
 
 export default function MacPicker({ macs, chips, buildDateIso }: Props) {
+  const market = useMarket();
+  const marketInfo = MARKETS[market];
   const [input, setInput] = useState<PickerInput>({
     workload: "coding",
     portability: "laptop",
@@ -52,10 +56,18 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
     storage: "moderate",
   });
 
+  useEffect(() => {
+    setInput((prev) => ({
+      ...prev,
+      market,
+      budgetUSD: Math.min(marketInfo.budgetMax, Math.max(marketInfo.budgetMin, marketInfo.defaultBudget)),
+    }));
+  }, [market, marketInfo.budgetMax, marketInfo.budgetMin, marketInfo.defaultBudget]);
+
   const chipsById = useMemo(() => new Map(chips.map((c) => [c.id, c])), [chips]);
   const recommendations = useMemo(
-    () => recommendMacs(input, macs, chipsById, new Date(buildDateIso)),
-    [input, macs, chipsById, buildDateIso]
+    () => recommendMacs({ ...input, market }, macs, chipsById, new Date(buildDateIso)),
+    [input, market, macs, chipsById, buildDateIso]
   );
 
   const top = recommendations[0];
@@ -142,14 +154,14 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
         <div>
           <div className="flex justify-between text-sm font-semibold text-zinc-900 dark:text-white mb-2">
             <label htmlFor="budget-range">4. Target Budget</label>
-            <span>${input.budgetUSD.toLocaleString()}</span>
+            <span>{formatPrice(input.budgetUSD, market)}</span>
           </div>
           <input
             id="budget-range"
             type="range"
-            min={700}
-            max={8000}
-            step={100}
+            min={marketInfo.budgetMin}
+            max={marketInfo.budgetMax}
+            step={marketInfo.budgetStep}
             value={input.budgetUSD}
             onChange={(e) =>
               setInput((prev) => ({ ...prev, budgetUSD: Number(e.target.value) }))
@@ -157,9 +169,9 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
             className="w-full accent-zinc-900 dark:accent-white"
           />
           <div className="flex justify-between text-xs text-zinc-500 mt-1">
-            <span>$700</span>
-            <span>$3,000</span>
-            <span>$8,000</span>
+            <span>{formatPrice(marketInfo.budgetMin, market)}</span>
+            <span>{formatPrice(Math.round((marketInfo.budgetMin + marketInfo.budgetMax) / 2), market)}</span>
+            <span>{formatPrice(marketInfo.budgetMax, market)}</span>
           </div>
         </div>
 
@@ -245,7 +257,7 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
               </div>
               <div className="rounded-xl bg-zinc-50 dark:bg-zinc-800/70 p-3">
                 <div className="text-xs text-zinc-500 dark:text-zinc-400">Est. Config</div>
-                <div className="text-lg font-bold mt-0.5">~${top.estimatedPriceUSD.toLocaleString()}</div>
+                <div className="text-lg font-bold mt-0.5">~{formatPrice(top.estimatedPrice, market)}</div>
               </div>
             </div>
 
@@ -308,7 +320,7 @@ export default function MacPicker({ macs, chips, buildDateIso }: Props) {
                     {alt.mac.name}
                   </div>
                   <div className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
-                    {alt.recommendedRamGB}GB RAM · ~${alt.estimatedPriceUSD.toLocaleString()}
+                    {alt.recommendedRamGB}GB RAM · ~{formatPrice(alt.estimatedPrice, market)}
                   </div>
                 </a>
               ))}

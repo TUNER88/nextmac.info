@@ -15,6 +15,7 @@ const STATUS_BADGE: Record<VintageStatus, string> = {
 export default function MacosTracker({ macs, macosVersions }: Props) {
   const [query, setQuery] = useState("");
   const [statusFilter, setStatusFilter] = useState<"all" | VintageStatus>("all");
+  const [familyFilter, setFamilyFilter] = useState<"all" | "silicon" | "intel">("all");
 
   const macosMap = useMemo(
     () => new Map(macosVersions.map((v) => [v.version, v])),
@@ -26,6 +27,9 @@ export default function MacosTracker({ macs, macosVersions }: Props) {
     return macs
       .filter((m) => {
         if (statusFilter !== "all" && m.vintageStatus !== statusFilter) return false;
+        const intel = m.chipIds.some((id) => id.startsWith("intel"));
+        if (familyFilter === "intel" && !intel) return false;
+        if (familyFilter === "silicon" && intel) return false;
         if (!q) return true;
         return (
           m.name.toLowerCase().includes(q) ||
@@ -34,7 +38,7 @@ export default function MacosTracker({ macs, macosVersions }: Props) {
         );
       })
       .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
-  }, [macs, query, statusFilter]);
+  }, [macs, query, statusFilter, familyFilter]);
 
   const estimateHorizon = (mac: Mac): string => {
     const releaseYear = Number(mac.releaseDate.slice(0, 4));
@@ -57,6 +61,24 @@ export default function MacosTracker({ macs, macosVersions }: Props) {
           className="w-full sm:max-w-sm rounded-xl border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-3.5 py-2 text-sm"
         />
         <div className="flex flex-wrap gap-2">
+          {([
+            ["all", "All chips"],
+            ["silicon", "Apple silicon"],
+            ["intel", "Intel"],
+          ] as const).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setFamilyFilter(id)}
+              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors cursor-pointer ${
+                familyFilter === id
+                  ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
+                  : "bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
           {(["all", "active", "vintage", "obsolete"] as const).map((st) => (
             <button
               key={st}

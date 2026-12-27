@@ -1,5 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import type { Chip, Mac, MacOSVersion } from "../lib/schemas";
+import { useMarket } from "../lib/useMarket";
+import { formatPrice, priceFor } from "../lib/markets";
 
 interface Props {
   macs: Mac[];
@@ -7,7 +9,16 @@ interface Props {
   macosVersions: MacOSVersion[];
 }
 
+function isIntel(mac: Mac): boolean {
+  return mac.chipIds.some((id) => id.startsWith("intel"));
+}
+
+function byNewest(a: Mac, b: Mac): number {
+  return b.releaseDate.localeCompare(a.releaseDate) || a.name.localeCompare(b.name);
+}
+
 export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
+  const market = useMarket();
   const chipsById = useMemo(() => new Map(chips.map((c) => [c.id, c])), [chips]);
   const macosByVersion = useMemo(
     () => new Map(macosVersions.map((v) => [v.version, v])),
@@ -15,15 +26,18 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
   );
 
   const olderMacs = useMemo(
-    () => macs.filter((m) => !m.current),
+    () => macs.filter((m) => !m.current).sort(byNewest),
     [macs]
   );
+  const olderSiliconLaptops = olderMacs.filter((m) => !isIntel(m) && m.batteryHours !== null);
+  const olderSiliconDesktops = olderMacs.filter((m) => !isIntel(m) && m.batteryHours === null);
+  const intelMacs = olderMacs.filter((m) => isIntel(m));
   const currentMacs = useMemo(
     () => macs.filter((m) => m.current && !(m.rumorNote && /discontinued/i.test(m.rumorNote))),
     [macs]
   );
 
-  const [fromSlug, setFromSlug] = useState<string>(olderMacs[olderMacs.length - 2]?.slug ?? olderMacs[0]?.slug ?? macs[0].slug);
+  const [fromSlug, setFromSlug] = useState<string>("macbook-pro-16-m1-2021");
   const [toSlug, setToSlug] = useState<string>("macbook-pro-14");
   const [toChipId, setToChipId] = useState<string>("m5-pro");
 
@@ -94,15 +108,29 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
             onChange={(e) => setFromSlug(e.target.value)}
             className="w-full rounded-xl border border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-3 py-2.5 text-sm font-medium"
           >
-            <optgroup label="Older Apple Silicon & Intel">
-              {olderMacs.map((m) => (
+            <optgroup label="Current lineup">
+              {[...currentMacs].sort(byNewest).map((m) => (
                 <option key={m.slug} value={m.slug}>
                   {m.name}
                 </option>
               ))}
             </optgroup>
-            <optgroup label="Current Lineup">
-              {currentMacs.map((m) => (
+            <optgroup label="Earlier Apple Silicon laptops">
+              {olderSiliconLaptops.map((m) => (
+                <option key={m.slug} value={m.slug}>
+                  {m.name}
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label="Earlier Apple Silicon desktops">
+              {olderSiliconDesktops.map((m) => (
+                <option key={m.slug} value={m.slug}>
+                  {m.name}
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label="Intel Macs">
+              {intelMacs.map((m) => (
                 <option key={m.slug} value={m.slug}>
                   {m.name}
                 </option>
@@ -126,7 +154,7 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
           >
             {currentMacs.map((m) => (
               <option key={m.slug} value={m.slug}>
-                {m.name} (from ${m.basePriceUSD.toLocaleString()})
+                {m.name} (from {formatPrice(priceFor(m, market), market)})
               </option>
             ))}
           </select>
@@ -211,6 +239,15 @@ export default function UpgradeCompare({ macs, chips, macosVersions }: Props) {
           <h3 className="font-semibold text-zinc-900 dark:text-white">
             Hardware &amp; Connectivity
           </h3>
+          <div className="flex justify-between py-2 border-b border-zinc-100 dark:border-zinc-800">
+            <span className="text-zinc-500">Starting price</span>
+            <span className="font-medium">
+              {formatPrice(priceFor(fromMac, market), market)} →{" "}
+              <strong className="text-zinc-900 dark:text-white">
+                {formatPrice(priceFor(toMac, market), market)}
+              </strong>
+            </span>
+          </div>
           <div className="flex justify-between py-2 border-b border-zinc-100 dark:border-zinc-800">
             <span className="text-zinc-500">Battery Life</span>
             <span className="font-medium">

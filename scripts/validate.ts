@@ -40,6 +40,9 @@ if (macosVersions.size !== macos.length) {
 }
 
 for (const mac of macs) {
+  if (mac.prices.US !== mac.basePriceUSD) {
+    throw new Error(`Mac "${mac.slug}" prices.US (${mac.prices.US}) must match basePriceUSD (${mac.basePriceUSD})`);
+  }
   for (const cid of mac.chipIds) {
     if (!chipIds.has(cid)) {
       throw new Error(`Mac "${mac.slug}" references unknown chipId "${cid}"`);

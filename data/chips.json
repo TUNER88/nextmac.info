@@ -153,23 +153,6 @@
     "maxExternalDisplays": 4
   },
   {
-    "id": "m3-ultra",
-    "name": "Apple M3 Ultra",
-    "family": "M3",
-    "cpuCores": 32,
-    "gpuCores": 80,
-    "memoryBandwidthGBs": 819,
-    "ramOptionsGB": [
-      96,
-      256,
-      512
-    ],
-    "geekbenchSingle": 3220,
-    "geekbenchMulti": 28100,
-    "geekbenchMetal": 258000,
-    "maxExternalDisplays": 8
-  },
-  {
     "id": "m3",
     "name": "Apple M3",
     "family": "M3",
@@ -185,6 +168,57 @@
     "geekbenchMulti": 11900,
     "geekbenchMetal": 47200,
     "maxExternalDisplays": 2
+  },
+  {
+    "id": "m3-pro",
+    "name": "Apple M3 Pro",
+    "family": "M3",
+    "cpuCores": 12,
+    "gpuCores": 18,
+    "memoryBandwidthGBs": 150,
+    "ramOptionsGB": [
+      18,
+      36
+    ],
+    "geekbenchSingle": 3124,
+    "geekbenchMulti": 15646,
+    "geekbenchMetal": 82272,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "m3-max",
+    "name": "Apple M3 Max",
+    "family": "M3",
+    "cpuCores": 16,
+    "gpuCores": 40,
+    "memoryBandwidthGBs": 400,
+    "ramOptionsGB": [
+      36,
+      48,
+      64,
+      128
+    ],
+    "geekbenchSingle": 2984,
+    "geekbenchMulti": 20774,
+    "geekbenchMetal": 164090,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "m3-ultra",
+    "name": "Apple M3 Ultra",
+    "family": "M3",
+    "cpuCores": 32,
+    "gpuCores": 80,
+    "memoryBandwidthGBs": 819,
+    "ramOptionsGB": [
+      96,
+      256,
+      512
+    ],
+    "geekbenchSingle": 3220,
+    "geekbenchMulti": 28100,
+    "geekbenchMetal": 258000,
+    "maxExternalDisplays": 8
   },
   {
     "id": "m2",
@@ -204,6 +238,39 @@
     "maxExternalDisplays": 1
   },
   {
+    "id": "m2-pro",
+    "name": "Apple M2 Pro",
+    "family": "M2",
+    "cpuCores": 12,
+    "gpuCores": 19,
+    "memoryBandwidthGBs": 200,
+    "ramOptionsGB": [
+      16,
+      32
+    ],
+    "geekbenchSingle": 2684,
+    "geekbenchMulti": 14879,
+    "geekbenchMetal": 86412,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "m2-max",
+    "name": "Apple M2 Max",
+    "family": "M2",
+    "cpuCores": 12,
+    "gpuCores": 38,
+    "memoryBandwidthGBs": 400,
+    "ramOptionsGB": [
+      32,
+      64,
+      96
+    ],
+    "geekbenchSingle": 2699,
+    "geekbenchMulti": 15184,
+    "geekbenchMetal": 151394,
+    "maxExternalDisplays": 4
+  },
+  {
     "id": "m2-ultra",
     "name": "Apple M2 Ultra",
     "family": "M2",
@@ -215,9 +282,9 @@
       128,
       192
     ],
-    "geekbenchSingle": 2790,
-    "geekbenchMulti": 21395,
-    "geekbenchMetal": 219000,
+    "geekbenchSingle": 2711,
+    "geekbenchMulti": 22289,
+    "geekbenchMetal": 227124,
     "maxExternalDisplays": 8
   },
   {
@@ -247,9 +314,9 @@
       16,
       32
     ],
-    "geekbenchSingle": 2380,
-    "geekbenchMulti": 12150,
-    "geekbenchMetal": 68500,
+    "geekbenchSingle": 2394,
+    "geekbenchMulti": 12393,
+    "geekbenchMetal": 71109,
     "maxExternalDisplays": 2
   },
   {
@@ -263,27 +330,42 @@
       32,
       64
     ],
-    "geekbenchSingle": 2390,
-    "geekbenchMulti": 12350,
-    "geekbenchMetal": 112000,
+    "geekbenchSingle": 2439,
+    "geekbenchMulti": 12923,
+    "geekbenchMetal": 121368,
     "maxExternalDisplays": 4
   },
   {
-    "id": "intel-i9-2019",
-    "name": "Intel Core i9-9880H (2019)",
-    "family": "Intel",
-    "cpuCores": 8,
-    "gpuCores": 20,
-    "memoryBandwidthGBs": 43,
+    "id": "m1-ultra",
+    "name": "Apple M1 Ultra",
+    "family": "M1",
+    "cpuCores": 20,
+    "gpuCores": 64,
+    "memoryBandwidthGBs": 800,
     "ramOptionsGB": [
-      16,
-      32,
-      64
+      64,
+      128
     ],
-    "geekbenchSingle": 1150,
-    "geekbenchMulti": 5750,
-    "geekbenchMetal": 27500,
-    "maxExternalDisplays": 4
+    "geekbenchSingle": 2412,
+    "geekbenchMulti": 18870,
+    "geekbenchMetal": 180619,
+    "maxExternalDisplays": 5
+  },
+  {
+    "id": "intel-mba-2020",
+    "name": "Intel Core i5-1030NG7 (MacBook Air 2020)",
+    "family": "Intel",
+    "cpuCores": 4,
+    "gpuCores": 1,
+    "memoryBandwidthGBs": 60,
+    "ramOptionsGB": [
+      8,
+      16
+    ],
+    "geekbenchSingle": 1142,
+    "geekbenchMulti": 2861,
+    "geekbenchMetal": 8900,
+    "maxExternalDisplays": 1
   },
   {
     "id": "intel-i5-2020",
@@ -296,9 +378,110 @@
       16,
       32
     ],
-    "geekbenchSingle": 1260,
-    "geekbenchMulti": 4320,
+    "geekbenchSingle": 1267,
+    "geekbenchMulti": 4376,
     "geekbenchMetal": 8900,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "intel-mba-2018",
+    "name": "Intel Core i5-8210Y (MacBook Air 2018/2019)",
+    "family": "Intel",
+    "cpuCores": 2,
+    "gpuCores": 1,
+    "memoryBandwidthGBs": 34,
+    "ramOptionsGB": [
+      8,
+      16
+    ],
+    "geekbenchSingle": 924,
+    "geekbenchMulti": 1673,
+    "geekbenchMetal": 4500,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "intel-mbp13-2018",
+    "name": "Intel Core i5-8259U (MacBook Pro 13-inch 2018)",
+    "family": "Intel",
+    "cpuCores": 4,
+    "gpuCores": 1,
+    "memoryBandwidthGBs": 34,
+    "ramOptionsGB": [
+      8,
+      16
+    ],
+    "geekbenchSingle": 1219,
+    "geekbenchMulti": 4034,
+    "geekbenchMetal": 8500,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "intel-mbp13-2019",
+    "name": "Intel Core i5-8279U (MacBook Pro 13-inch 2019)",
+    "family": "Intel",
+    "cpuCores": 4,
+    "gpuCores": 1,
+    "memoryBandwidthGBs": 34,
+    "ramOptionsGB": [
+      8,
+      16
+    ],
+    "geekbenchSingle": 1199,
+    "geekbenchMulti": 4137,
+    "geekbenchMetal": 8500,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "intel-imac-215-2019",
+    "name": "Intel Core i5-8500 (iMac 21.5-inch 2019)",
+    "family": "Intel",
+    "cpuCores": 6,
+    "gpuCores": 1,
+    "memoryBandwidthGBs": 43,
+    "ramOptionsGB": [
+      8,
+      16,
+      32
+    ],
+    "geekbenchSingle": 1353,
+    "geekbenchMulti": 4967,
+    "geekbenchMetal": 12000,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "intel-mini-2018",
+    "name": "Intel Core i5-8500B (Mac mini 2018)",
+    "family": "Intel",
+    "cpuCores": 6,
+    "gpuCores": 1,
+    "memoryBandwidthGBs": 43,
+    "ramOptionsGB": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "geekbenchSingle": 1334,
+    "geekbenchMulti": 4774,
+    "geekbenchMetal": 9000,
+    "maxExternalDisplays": 3
+  },
+  {
+    "id": "intel-imac-27-2019",
+    "name": "Intel Core i5-9600K (iMac 27-inch 2019)",
+    "family": "Intel",
+    "cpuCores": 6,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 43,
+    "ramOptionsGB": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "geekbenchSingle": 1397,
+    "geekbenchMulti": 5135,
+    "geekbenchMetal": 28000,
     "maxExternalDisplays": 2
   },
   {
@@ -315,9 +498,97 @@
       64,
       128
     ],
-    "geekbenchSingle": 1620,
-    "geekbenchMulti": 7850,
+    "geekbenchSingle": 1655,
+    "geekbenchMulti": 7757,
     "geekbenchMetal": 38000,
     "maxExternalDisplays": 2
+  },
+  {
+    "id": "intel-mbp15-2018",
+    "name": "Intel Core i7-8750H (MacBook Pro 15-inch 2018)",
+    "family": "Intel",
+    "cpuCores": 6,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 38,
+    "ramOptionsGB": [
+      16,
+      32
+    ],
+    "geekbenchSingle": 1232,
+    "geekbenchMulti": 4869,
+    "geekbenchMetal": 22000,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "intel-mbp15-2019",
+    "name": "Intel Core i7-9750H (MacBook Pro 15-inch 2019)",
+    "family": "Intel",
+    "cpuCores": 6,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 38,
+    "ramOptionsGB": [
+      16,
+      32
+    ],
+    "geekbenchSingle": 1295,
+    "geekbenchMulti": 5095,
+    "geekbenchMetal": 24000,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "intel-i9-2019",
+    "name": "Intel Core i9-9880H (2019)",
+    "family": "Intel",
+    "cpuCores": 8,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 43,
+    "ramOptionsGB": [
+      16,
+      32,
+      64
+    ],
+    "geekbenchSingle": 1370,
+    "geekbenchMulti": 6257,
+    "geekbenchMetal": 27500,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "intel-imac-pro-2017",
+    "name": "Intel Xeon W-2140B (iMac Pro 2017)",
+    "family": "Intel",
+    "cpuCores": 8,
+    "gpuCores": 56,
+    "memoryBandwidthGBs": 85,
+    "ramOptionsGB": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "geekbenchSingle": 1305,
+    "geekbenchMulti": 7369,
+    "geekbenchMetal": 42000,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "intel-mac-pro-2019",
+    "name": "Intel Xeon W-3223 (Mac Pro 2019)",
+    "family": "Intel",
+    "cpuCores": 8,
+    "gpuCores": 56,
+    "memoryBandwidthGBs": 141,
+    "ramOptionsGB": [
+      32,
+      48,
+      96,
+      192,
+      384,
+      768,
+      1536
+    ],
+    "geekbenchSingle": 1262,
+    "geekbenchMulti": 7326,
+    "geekbenchMetal": 45000,
+    "maxExternalDisplays": 6
   }
 ]

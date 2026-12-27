@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import PriceTag from "../../components/PriceTag.astro";
 import { StatusBadge, statusBarColor } from "../../components/StatusBadge";
 import { CATEGORY_LABELS, currentMacs, getChip, getMacOSLabel } from "../../lib/data";
 import { evaluateBuyersGuide } from "../../lib/buyersGuide";
@@ -48,7 +49,7 @@ const sortedHistory = [...mac.releaseHistory].sort().reverse();
     <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4">
       <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/70 p-4">
         <div class="text-xs text-zinc-500">Starting Price</div>
-        <div class="text-xl font-bold mt-1">${mac.basePriceUSD.toLocaleString()}</div>
+        <div class="text-xl font-bold mt-1"><PriceTag mac={mac} showTaxNote /></div>
       </div>
       <div class="rounded-xl bg-zinc-50 dark:bg-zinc-800/70 p-4">
         <div class="text-xs text-zinc-500">Days Since Release</div>

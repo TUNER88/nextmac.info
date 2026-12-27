@@ -15,3 +15,30 @@
     @apply bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100;
   }
 }
+
+html[data-market] [data-price-market] {
+  display: none;
+}
+html[data-market="US"] [data-price-market="US"],
+html[data-market="DE"] [data-price-market="DE"],
+html[data-market="UK"] [data-price-market="UK"],
+html[data-market="CA"] [data-price-market="CA"],
+html[data-market="AU"] [data-price-market="AU"],
+html[data-market="JP"] [data-price-market="JP"] {
+  display: inline;
+}
+html:not([data-market]) [data-price-market="US"] {
+  display: inline;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

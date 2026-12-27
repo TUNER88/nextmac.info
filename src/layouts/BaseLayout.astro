@@ -29,6 +29,28 @@ function isActive(href: string): boolean {
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script is:inline>
+      (function () {
+        try {
+          var key = "nextmac-market";
+          var allowed = ["US", "DE", "UK", "CA", "AU", "JP"];
+          var stored = localStorage.getItem(key);
+          var market = allowed.indexOf(stored) >= 0 ? stored : null;
+          if (!market) {
+            var lang = (navigator.language || "en-US").toLowerCase();
+            if (lang === "de" || lang.indexOf("de-") === 0) market = "DE";
+            else if (lang === "en-gb" || lang.slice(-3) === "-gb") market = "UK";
+            else if (lang === "en-ca" || lang === "fr-ca" || lang.slice(-3) === "-ca") market = "CA";
+            else if (lang === "en-au" || lang.slice(-3) === "-au") market = "AU";
+            else if (lang === "ja" || lang.indexOf("ja-") === 0) market = "JP";
+            else market = "US";
+          }
+          document.documentElement.dataset.market = market;
+        } catch (e) {
+          document.documentElement.dataset.market = "US";
+        }
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -71,6 +93,21 @@ function isActive(href: string): boolean {
             </a>
           ))}
         </nav>
+        <label class="shrink-0 flex items-center gap-1.5 text-xs text-zinc-500 dark:text-zinc-400">
+          <span class="sr-only">Market</span>
+          <select
+            id="market-select"
+            aria-label="Market and currency"
+            class="rounded-full border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-2.5 py-1.5 text-xs font-medium text-zinc-800 dark:text-zinc-100"
+          >
+            <option value="US">US · USD</option>
+            <option value="DE">DE · EUR</option>
+            <option value="UK">UK · GBP</option>
+            <option value="CA">CA · CAD</option>
+            <option value="AU">AU · AUD</option>
+            <option value="JP">JP · JPY</option>
+          </select>
+        </label>
       </div>
     </header>
 
@@ -93,5 +130,17 @@ function isActive(href: string): boolean {
         </div>
       </div>
     </footer>
+  <script>
+      import { isMarketId, setMarket, resolveInitialMarket } from "../lib/markets";
+      const select = document.getElementById("market-select") as HTMLSelectElement | null;
+      const initial = resolveInitialMarket();
+      setMarket(initial);
+      if (select) {
+        select.value = initial;
+        select.addEventListener("change", () => {
+          if (isMarketId(select.value)) setMarket(select.value);
+        });
+      }
+    </script>
   </body>
 </html>

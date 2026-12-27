@@ -2,6 +2,8 @@ import React, { useMemo, useState } from "react";
 import type { Chip, Mac } from "../lib/schemas";
 import type { BuyersGuideVerdict } from "../lib/buyersGuide";
 import { StatusBadge, statusBarColor } from "./StatusBadge";
+import { useMarket } from "../lib/useMarket";
+import { MARKETS, formatPrice, priceFor } from "../lib/markets";
 
 export interface MacGuideItem {
   mac: Mac;
@@ -19,6 +21,7 @@ const FILTERS: { id: string; label: string }[] = [
 
 export default function BuyersGuideGrid({ items }: { items: MacGuideItem[] }) {
   const [filter, setFilter] = useState("all");
+  const market = useMarket();
 
   const filtered = useMemo(() => {
     return items.filter((item) => {
@@ -78,7 +81,8 @@ export default function BuyersGuideGrid({ items }: { items: MacGuideItem[] }) {
 
                 <div className="mt-4 flex items-baseline justify-between text-sm">
                   <span className="text-zinc-500 dark:text-zinc-400">
-                    From <strong className="text-zinc-900 dark:text-white font-semibold">${mac.basePriceUSD.toLocaleString()}</strong>
+                    From <strong className="text-zinc-900 dark:text-white font-semibold">{formatPrice(priceFor(mac, market), market)}</strong>
+                    <span className="ml-1 text-xs">{MARKETS[market].taxNote}</span>
                   </span>
                   <span className="text-xs text-zinc-500 dark:text-zinc-400">
                     Released {mac.releaseDate}
