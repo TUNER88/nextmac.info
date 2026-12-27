@@ -1,0 +1,97 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  ogType?: string;
+}
+
+const { title, description, ogType = "website" } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? "https://nextmac.info");
+const currentPath = Astro.url.pathname;
+
+const navLinks = [
+  { href: "/", label: "Buyer's Guide" },
+  { href: "/picker", label: "Mac Picker" },
+  { href: "/ai", label: "Local AI" },
+  { href: "/compare", label: "Compare" },
+  { href: "/macos", label: "macOS & Vintage" },
+];
+
+function isActive(href: string): boolean {
+  if (href === "/") return currentPath === "/" || currentPath.startsWith("/mac/");
+  return currentPath === href || currentPath.startsWith(href + "/");
+}
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL.toString()} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonicalURL.toString()} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content="nextmac.info" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2318181b'/%3E%3Cpath d='M8 10.5A2.5 2.5 0 0 1 10.5 8h11A2.5 2.5 0 0 1 24 10.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 8 18.5v-8zm-2 13h20' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 border-b border-zinc-200/80 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <a href="/" class="flex items-center gap-2.5 font-semibold tracking-tight text-zinc-900 dark:text-white shrink-0">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 text-sm font-bold">
+            M
+          </span>
+          <span class="text-base">nextmac<span class="text-zinc-400 font-normal">.info</span></span>
+        </a>
+        <nav aria-label="Primary" class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1">
+          {navLinks.map((link) => (
+            <a
+              href={link.href}
+              class:list={[
+                "px-3 py-1.5 rounded-full text-sm font-medium whitespace-nowrap transition-colors",
+                isActive(link.href)
+                  ? "bg-zinc-900 text-white dark:bg-white dark:text-zinc-950"
+                  : "text-zinc-600 hover:text-zinc-900 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:text-white dark:hover:bg-zinc-900",
+              ]}
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12">
+      <slot />
+    </main>
+
+    <footer class="border-t border-zinc-200 dark:border-zinc-800 mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-zinc-500 dark:text-zinc-400">
+        <div>
+          <p class="font-medium text-zinc-700 dark:text-zinc-300">nextmac.info — Independent Mac Buying &amp; Upgrade Guide</p>
+          <p class="mt-1">Not affiliated with Apple Inc. Benchmarks, refresh cycles, and local AI estimates are rebuilt daily.</p>
+        </div>
+        <div class="flex flex-wrap gap-4">
+          <a href="/" class="hover:text-zinc-900 dark:hover:text-white">Buyer's Guide</a>
+          <a href="/picker" class="hover:text-zinc-900 dark:hover:text-white">Picker</a>
+          <a href="/ai" class="hover:text-zinc-900 dark:hover:text-white">Local AI</a>
+          <a href="/compare" class="hover:text-zinc-900 dark:hover:text-white">Compare</a>
+          <a href="/macos" class="hover:text-zinc-900 dark:hover:text-white">macOS</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

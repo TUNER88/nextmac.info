@@ -1,0 +1,42 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MacosTracker from "../components/MacosTracker";
+import { macosVersions, macs } from "../lib/data";
+
+const supportedOS = macosVersions.filter((v) => v.supported);
+---
+
+<BaseLayout
+  title="macOS Support & Vintage / Obsolete Mac Tracker | nextmac.info"
+  description="Check supported macOS versions, security update horizons, and Apple Vintage or Obsolete status for every Mac before buying new or used."
+>
+  <section class="mb-8">
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-white">
+      macOS &amp; Vintage Tracker
+    </h1>
+    <p class="mt-2 max-w-2xl text-zinc-600 dark:text-zinc-400">
+      Synced automatically with endoflife.date. Essential for checking security update longevity before buying a new or secondhand Mac.
+    </p>
+  </section>
+
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+    {supportedOS.map((os) => (
+      <div class="rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/70 p-4">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+            Supported
+          </span>
+          <span class="text-xs text-zinc-500 font-mono">
+            {os.latest ?? os.version}
+          </span>
+        </div>
+        <div class="mt-1 text-lg font-bold text-zinc-900 dark:text-white">
+          macOS {os.version} {os.codename}
+        </div>
+        <div class="text-xs text-zinc-500 mt-1">Released {os.releaseDate}</div>
+      </div>
+    ))}
+  </div>
+
+  <MacosTracker client:load macs={macs} macosVersions={macosVersions} />
+</BaseLayout>

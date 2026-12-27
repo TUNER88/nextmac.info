@@ -1,0 +1,308 @@
+[
+  {
+    "id": "qwen3.5-4b",
+    "name": "Qwen 3.5 4B",
+    "family": "Qwen",
+    "paramsB": 4.7,
+    "activeParamsB": 4.7,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 3.1,
+      "Q8_0": 5.2,
+      "FP16": 9.5
+    },
+    "contextOverheadGB": 1,
+    "ollamaTag": "qwen3.5:4b",
+    "hfRepo": "Qwen/Qwen3.5-4B-Instruct",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "gemma4-e4b",
+    "name": "Gemma 4 E4B (8B)",
+    "family": "Gemma",
+    "paramsB": 8,
+    "activeParamsB": 4,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 5,
+      "Q8_0": 8.6,
+      "FP16": 16
+    },
+    "contextOverheadGB": 1.5,
+    "ollamaTag": "gemma4:e4b",
+    "hfRepo": "google/gemma-4-e4b-it",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "qwen3.5-9b",
+    "name": "Qwen 3.5 9B",
+    "family": "Qwen",
+    "paramsB": 9.7,
+    "activeParamsB": 9.7,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 6.1,
+      "Q8_0": 10.4,
+      "FP16": 19.4
+    },
+    "contextOverheadGB": 1.5,
+    "ollamaTag": "qwen3.5:9b",
+    "hfRepo": "Qwen/Qwen3.5-9B-Instruct",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "gemma4-12b",
+    "name": "Gemma 4 12B",
+    "family": "Gemma",
+    "paramsB": 12,
+    "activeParamsB": 12,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 7.6,
+      "Q8_0": 12.9,
+      "FP16": 24
+    },
+    "contextOverheadGB": 2,
+    "ollamaTag": "gemma4:12b",
+    "hfRepo": "google/gemma-4-12b-it",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "phi4-14b",
+    "name": "Phi-4 14B",
+    "family": "Phi",
+    "paramsB": 14.7,
+    "activeParamsB": 14.7,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 9.1,
+      "Q8_0": 15.6,
+      "FP16": 29.4
+    },
+    "contextOverheadGB": 2,
+    "ollamaTag": "phi4:14b",
+    "hfRepo": "microsoft/phi-4",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "deepseek-r1-14b",
+    "name": "DeepSeek-R1 Distill Qwen 14B",
+    "family": "DeepSeek",
+    "paramsB": 14.8,
+    "activeParamsB": 14.8,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 9.2,
+      "Q8_0": 15.8,
+      "FP16": 29.6
+    },
+    "contextOverheadGB": 2,
+    "ollamaTag": "deepseek-r1:14b",
+    "hfRepo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "gpt-oss-20b",
+    "name": "gpt-oss 20B",
+    "family": "OpenAI OSS",
+    "paramsB": 20.9,
+    "activeParamsB": 3.6,
+    "isMoE": true,
+    "quantizations": {
+      "Q4_K_M": 13,
+      "Q8_0": 22.2,
+      "FP16": 41.8
+    },
+    "contextOverheadGB": 2,
+    "ollamaTag": "gpt-oss:20b",
+    "hfRepo": "openai/gpt-oss-20b",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "mistral-small-3.2-24b",
+    "name": "Mistral Small 3.2 24B",
+    "family": "Mistral",
+    "paramsB": 24,
+    "activeParamsB": 24,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 14.8,
+      "Q8_0": 25.6,
+      "FP16": 48
+    },
+    "contextOverheadGB": 2.5,
+    "ollamaTag": "mistral-small3.2:24b",
+    "hfRepo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "gemma4-26b-a4b",
+    "name": "Gemma 4 26B-A4B (MoE)",
+    "family": "Gemma",
+    "paramsB": 25.8,
+    "activeParamsB": 4,
+    "isMoE": true,
+    "quantizations": {
+      "Q4_K_M": 15.8,
+      "Q8_0": 27.4,
+      "FP16": 51.6
+    },
+    "contextOverheadGB": 2,
+    "ollamaTag": "gemma4:26b",
+    "hfRepo": "google/gemma-4-26b-a4b-it",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "qwen3.8-27b",
+    "name": "Qwen 3.8 27B",
+    "family": "Qwen",
+    "paramsB": 27.8,
+    "activeParamsB": 27.8,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 17.2,
+      "Q8_0": 29.6,
+      "FP16": 55.6
+    },
+    "contextOverheadGB": 2.5,
+    "ollamaTag": "qwen3.8:27b",
+    "hfRepo": "Qwen/Qwen3.8-27B-Instruct",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "qwen3-coder-30b-a3b",
+    "name": "Qwen3-Coder 30B-A3B (MoE)",
+    "family": "Qwen",
+    "paramsB": 30.5,
+    "activeParamsB": 3.3,
+    "isMoE": true,
+    "quantizations": {
+      "Q4_K_M": 18.6,
+      "Q8_0": 32.5,
+      "FP16": 61
+    },
+    "contextOverheadGB": 2.5,
+    "ollamaTag": "qwen3-coder:30b",
+    "hfRepo": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "gemma4-31b",
+    "name": "Gemma 4 31B",
+    "family": "Gemma",
+    "paramsB": 31.3,
+    "activeParamsB": 31.3,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 19.4,
+      "Q8_0": 33.4,
+      "FP16": 62.6
+    },
+    "contextOverheadGB": 3,
+    "ollamaTag": "gemma4:31b",
+    "hfRepo": "google/gemma-4-31b-it",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "deepseek-r1-32b",
+    "name": "DeepSeek-R1 Distill Qwen 32B",
+    "family": "DeepSeek",
+    "paramsB": 32.8,
+    "activeParamsB": 32.8,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 20.2,
+      "Q8_0": 34.8,
+      "FP16": 65.6
+    },
+    "contextOverheadGB": 3,
+    "ollamaTag": "deepseek-r1:32b",
+    "hfRepo": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen 4 35B-A3B (MoE)",
+    "family": "Qwen",
+    "paramsB": 35,
+    "activeParamsB": 3.5,
+    "isMoE": true,
+    "quantizations": {
+      "Q4_K_M": 21.5,
+      "Q8_0": 37.2,
+      "FP16": 70
+    },
+    "contextOverheadGB": 2.5,
+    "ollamaTag": "qwen4:35b-a3b",
+    "hfRepo": "Qwen/Qwen4-35B-A3B",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "llama3.3-70b",
+    "name": "Llama 3.3 70B",
+    "family": "Llama",
+    "paramsB": 70.6,
+    "activeParamsB": 70.6,
+    "isMoE": false,
+    "quantizations": {
+      "Q4_K_M": 42.5,
+      "Q8_0": 75,
+      "FP16": 141.2
+    },
+    "contextOverheadGB": 4,
+    "ollamaTag": "llama3.3:70b",
+    "hfRepo": "meta-llama/Llama-3.3-70B-Instruct",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "gpt-oss-120b",
+    "name": "gpt-oss 120B (MoE)",
+    "family": "OpenAI OSS",
+    "paramsB": 116.8,
+    "activeParamsB": 5.1,
+    "isMoE": true,
+    "quantizations": {
+      "Q4_K_M": 65,
+      "Q8_0": 124,
+      "FP16": 233.6
+    },
+    "contextOverheadGB": 4,
+    "ollamaTag": "gpt-oss:120b",
+    "hfRepo": "openai/gpt-oss-120b",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "qwen3.8-flash-180b",
+    "name": "Qwen 3.8 Flash Next 180B (MoE)",
+    "family": "Qwen",
+    "paramsB": 180,
+    "activeParamsB": 15,
+    "isMoE": true,
+    "quantizations": {
+      "Q4_K_M": 105,
+      "Q8_0": 190,
+      "FP16": 360
+    },
+    "contextOverheadGB": 6,
+    "ollamaTag": "qwen3.8:180b",
+    "hfRepo": "Qwen/Qwen3.8-Flash-Next-180B",
+    "updatedAt": "2026-12-27"
+  },
+  {
+    "id": "deepseek-r1-671b",
+    "name": "DeepSeek-R1 671B (MoE)",
+    "family": "DeepSeek",
+    "paramsB": 671,
+    "activeParamsB": 37,
+    "isMoE": true,
+    "quantizations": {
+      "Q4_K_M": 395,
+      "Q8_0": 710,
+      "FP16": 1342
+    },
+    "contextOverheadGB": 12,
+    "ollamaTag": "deepseek-r1:671b",
+    "hfRepo": "deepseek-ai/DeepSeek-R1",
+    "updatedAt": "2026-12-27"
+  }
+]

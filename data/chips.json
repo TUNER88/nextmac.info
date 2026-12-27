@@ -1,0 +1,323 @@
+[
+  {
+    "id": "a18-pro",
+    "name": "Apple A18 Pro",
+    "family": "A-series",
+    "cpuCores": 6,
+    "gpuCores": 6,
+    "memoryBandwidthGBs": 60,
+    "ramOptionsGB": [
+      8
+    ],
+    "geekbenchSingle": 3420,
+    "geekbenchMulti": 8650,
+    "geekbenchMetal": 32800,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "m6",
+    "name": "Apple M6",
+    "family": "M6",
+    "cpuCores": 12,
+    "gpuCores": 12,
+    "memoryBandwidthGBs": 170,
+    "ramOptionsGB": [
+      16,
+      24,
+      32
+    ],
+    "geekbenchSingle": 4708,
+    "geekbenchMulti": 21405,
+    "geekbenchMetal": 84500,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "m5",
+    "name": "Apple M5",
+    "family": "M5",
+    "cpuCores": 10,
+    "gpuCores": 10,
+    "memoryBandwidthGBs": 153,
+    "ramOptionsGB": [
+      16,
+      24,
+      32
+    ],
+    "geekbenchSingle": 4260,
+    "geekbenchMulti": 17500,
+    "geekbenchMetal": 70683,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "m5-pro",
+    "name": "Apple M5 Pro",
+    "family": "M5",
+    "cpuCores": 18,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 307,
+    "ramOptionsGB": [
+      24,
+      48,
+      64
+    ],
+    "geekbenchSingle": 4295,
+    "geekbenchMulti": 28800,
+    "geekbenchMetal": 130912,
+    "maxExternalDisplays": 3
+  },
+  {
+    "id": "m5-max",
+    "name": "Apple M5 Max",
+    "family": "M5",
+    "cpuCores": 18,
+    "gpuCores": 40,
+    "memoryBandwidthGBs": 614,
+    "ramOptionsGB": [
+      36,
+      48,
+      64,
+      128
+    ],
+    "geekbenchSingle": 4336,
+    "geekbenchMulti": 30150,
+    "geekbenchMetal": 226635,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "m5-ultra",
+    "name": "Apple M5 Ultra",
+    "family": "M5",
+    "cpuCores": 36,
+    "gpuCores": 80,
+    "memoryBandwidthGBs": 1228,
+    "ramOptionsGB": [
+      96,
+      256,
+      512
+    ],
+    "geekbenchSingle": 4310,
+    "geekbenchMulti": 37870,
+    "geekbenchMetal": 385000,
+    "maxExternalDisplays": 8
+  },
+  {
+    "id": "m4",
+    "name": "Apple M4",
+    "family": "M4",
+    "cpuCores": 10,
+    "gpuCores": 10,
+    "memoryBandwidthGBs": 120,
+    "ramOptionsGB": [
+      16,
+      24,
+      32
+    ],
+    "geekbenchSingle": 3838,
+    "geekbenchMulti": 14838,
+    "geekbenchMetal": 57500,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "m4-pro",
+    "name": "Apple M4 Pro",
+    "family": "M4",
+    "cpuCores": 14,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 273,
+    "ramOptionsGB": [
+      24,
+      48,
+      64
+    ],
+    "geekbenchSingle": 3870,
+    "geekbenchMulti": 22661,
+    "geekbenchMetal": 111000,
+    "maxExternalDisplays": 3
+  },
+  {
+    "id": "m4-max",
+    "name": "Apple M4 Max",
+    "family": "M4",
+    "cpuCores": 16,
+    "gpuCores": 40,
+    "memoryBandwidthGBs": 546,
+    "ramOptionsGB": [
+      36,
+      48,
+      64,
+      128
+    ],
+    "geekbenchSingle": 3920,
+    "geekbenchMulti": 25600,
+    "geekbenchMetal": 192000,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "m3-ultra",
+    "name": "Apple M3 Ultra",
+    "family": "M3",
+    "cpuCores": 32,
+    "gpuCores": 80,
+    "memoryBandwidthGBs": 819,
+    "ramOptionsGB": [
+      96,
+      256,
+      512
+    ],
+    "geekbenchSingle": 3220,
+    "geekbenchMulti": 28100,
+    "geekbenchMetal": 258000,
+    "maxExternalDisplays": 8
+  },
+  {
+    "id": "m3",
+    "name": "Apple M3",
+    "family": "M3",
+    "cpuCores": 8,
+    "gpuCores": 10,
+    "memoryBandwidthGBs": 100,
+    "ramOptionsGB": [
+      8,
+      16,
+      24
+    ],
+    "geekbenchSingle": 3080,
+    "geekbenchMulti": 11900,
+    "geekbenchMetal": 47200,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "m2",
+    "name": "Apple M2",
+    "family": "M2",
+    "cpuCores": 8,
+    "gpuCores": 10,
+    "memoryBandwidthGBs": 100,
+    "ramOptionsGB": [
+      8,
+      16,
+      24
+    ],
+    "geekbenchSingle": 2582,
+    "geekbenchMulti": 9824,
+    "geekbenchMetal": 45500,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "m2-ultra",
+    "name": "Apple M2 Ultra",
+    "family": "M2",
+    "cpuCores": 24,
+    "gpuCores": 76,
+    "memoryBandwidthGBs": 800,
+    "ramOptionsGB": [
+      64,
+      128,
+      192
+    ],
+    "geekbenchSingle": 2790,
+    "geekbenchMulti": 21395,
+    "geekbenchMetal": 219000,
+    "maxExternalDisplays": 8
+  },
+  {
+    "id": "m1",
+    "name": "Apple M1",
+    "family": "M1",
+    "cpuCores": 8,
+    "gpuCores": 8,
+    "memoryBandwidthGBs": 68,
+    "ramOptionsGB": [
+      8,
+      16
+    ],
+    "geekbenchSingle": 2340,
+    "geekbenchMulti": 8350,
+    "geekbenchMetal": 33000,
+    "maxExternalDisplays": 1
+  },
+  {
+    "id": "m1-pro",
+    "name": "Apple M1 Pro",
+    "family": "M1",
+    "cpuCores": 10,
+    "gpuCores": 16,
+    "memoryBandwidthGBs": 200,
+    "ramOptionsGB": [
+      16,
+      32
+    ],
+    "geekbenchSingle": 2380,
+    "geekbenchMulti": 12150,
+    "geekbenchMetal": 68500,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "m1-max",
+    "name": "Apple M1 Max",
+    "family": "M1",
+    "cpuCores": 10,
+    "gpuCores": 32,
+    "memoryBandwidthGBs": 400,
+    "ramOptionsGB": [
+      32,
+      64
+    ],
+    "geekbenchSingle": 2390,
+    "geekbenchMulti": 12350,
+    "geekbenchMetal": 112000,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "intel-i9-2019",
+    "name": "Intel Core i9-9880H (2019)",
+    "family": "Intel",
+    "cpuCores": 8,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 43,
+    "ramOptionsGB": [
+      16,
+      32,
+      64
+    ],
+    "geekbenchSingle": 1150,
+    "geekbenchMulti": 5750,
+    "geekbenchMetal": 27500,
+    "maxExternalDisplays": 4
+  },
+  {
+    "id": "intel-i5-2020",
+    "name": "Intel Core i5-1038NG7 (2020)",
+    "family": "Intel",
+    "cpuCores": 4,
+    "gpuCores": 1,
+    "memoryBandwidthGBs": 59,
+    "ramOptionsGB": [
+      16,
+      32
+    ],
+    "geekbenchSingle": 1260,
+    "geekbenchMulti": 4320,
+    "geekbenchMetal": 8900,
+    "maxExternalDisplays": 2
+  },
+  {
+    "id": "intel-i7-2020-imac",
+    "name": "Intel Core i7-10700K (2020)",
+    "family": "Intel",
+    "cpuCores": 8,
+    "gpuCores": 20,
+    "memoryBandwidthGBs": 43,
+    "ramOptionsGB": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "geekbenchSingle": 1620,
+    "geekbenchMulti": 7850,
+    "geekbenchMetal": 38000,
+    "maxExternalDisplays": 2
+  }
+]

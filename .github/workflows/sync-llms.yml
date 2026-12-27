@@ -1,0 +1,41 @@
+name: Sync Local LLM Metadata
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh LLM metadata
+        run: npm run sync:llms
+
+      - name: Validate datasets
+        run: npm run validate
+
+      - name: Commit changes if any
+        run: |
+          if ! git diff --quiet data/llms.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/llms.json
+            git commit -m "chore(data): sync local LLM metadata"
+            git push
+          fi

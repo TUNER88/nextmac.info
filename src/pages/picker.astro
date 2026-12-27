@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MacPicker from "../components/MacPicker";
+import { chips, currentMacs } from "../lib/data";
+
+const buildDateIso = new Date().toISOString();
+---
+
+<BaseLayout
+  title="Mac Picker — Find the Best Mac for Your Workflow | nextmac.info"
+  description="Answer 6 quick questions about your workload, monitors, budget, and local AI needs to get an exact Mac, RAM, and SSD recommendation without overpaying."
+>
+  <section class="mb-8">
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-white">
+      Your Next Mac Picker
+    </h1>
+    <p class="mt-2 max-w-2xl text-zinc-600 dark:text-zinc-400">
+      Dial in your workload, displays, and budget for an instant recommendation — plus plain-English advice on which Apple upgrades to skip.
+    </p>
+  </section>
+
+  <MacPicker client:load macs={currentMacs} chips={chips} buildDateIso={buildDateIso} />
+</BaseLayout>

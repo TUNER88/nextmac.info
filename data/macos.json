@@ -1,0 +1,114 @@
+[
+  {
+    "version": "27",
+    "codename": "Golden Gate",
+    "releaseDate": "2026-09-14",
+    "eol": null,
+    "supported": true,
+    "latest": "27.3.1"
+  },
+  {
+    "version": "26",
+    "codename": "Tahoe",
+    "releaseDate": "2025-09-15",
+    "eol": null,
+    "supported": true,
+    "latest": "26.7.5"
+  },
+  {
+    "version": "15",
+    "codename": "Sequoia",
+    "releaseDate": "2024-09-16",
+    "eol": null,
+    "supported": true,
+    "latest": "15.8.5"
+  },
+  {
+    "version": "14",
+    "codename": "Sonoma",
+    "releaseDate": "2023-09-26",
+    "eol": "2026-09-14",
+    "supported": false,
+    "latest": "14.8.10"
+  },
+  {
+    "version": "13",
+    "codename": "Ventura",
+    "releaseDate": "2022-10-24",
+    "eol": "2025-09-15",
+    "supported": false,
+    "latest": "13.7.8"
+  },
+  {
+    "version": "12",
+    "codename": "Monterey",
+    "releaseDate": "2021-10-25",
+    "eol": "2024-09-16",
+    "supported": false,
+    "latest": "12.7.6"
+  },
+  {
+    "version": "11",
+    "codename": "Big Sur",
+    "releaseDate": "2020-11-12",
+    "eol": "2026-02-02",
+    "supported": false,
+    "latest": "11.7.11"
+  },
+  {
+    "version": "10.15",
+    "codename": "Catalina",
+    "releaseDate": "2019-10-07",
+    "eol": "2026-02-02",
+    "supported": false,
+    "latest": "10.15.8"
+  },
+  {
+    "version": "10.14",
+    "codename": "Mojave",
+    "releaseDate": "2018-09-24",
+    "eol": "2021-10-25",
+    "supported": false,
+    "latest": "10.14.6"
+  },
+  {
+    "version": "10.13",
+    "codename": "High Sierra",
+    "releaseDate": "2017-09-25",
+    "eol": "2020-12-01",
+    "supported": false,
+    "latest": "10.13.6"
+  },
+  {
+    "version": "10.12",
+    "codename": "Sierra",
+    "releaseDate": "2016-09-20",
+    "eol": "2019-10-01",
+    "supported": false,
+    "latest": "10.12.6"
+  },
+  {
+    "version": "10.11",
+    "codename": "El Capitan",
+    "releaseDate": "2015-09-30",
+    "eol": "2018-12-01",
+    "supported": false,
+    "latest": "10.11.6"
+  },
+  {
+    "version": "10.10",
+    "codename": "Yosemite",
+    "releaseDate": "2014-10-16",
+    "eol": "2017-08-01",
+    "supported": false,
+    "latest": "10.10.5"
+  },
+  {
+    "version": "10.9",
+    "codename": "Mavericks",
+    "releaseDate": "2013-10-22",
+    "eol": "2016-12-01",
+    "supported": false,
+    "latest": "10.9.5"
+  }
+]

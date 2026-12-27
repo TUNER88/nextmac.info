@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import LlmCalculator from "../components/LlmCalculator";
+import { chips, llms, macs } from "../lib/data";
+---
+
+<BaseLayout
+  title="Local AI & LLM Calculator for Apple Silicon Macs | nextmac.info"
+  description="Check which local LLMs (Qwen 4, Gemma 4, DeepSeek-R1, Llama 3.3, gpt-oss) fit in your Mac's Unified Memory and estimate real-world tok/s generation speed."
+>
+  <section class="mb-8">
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-white">
+      Local AI / LLM Calculator
+    </h1>
+    <p class="mt-2 max-w-2xl text-zinc-600 dark:text-zinc-400">
+      Pick a Mac chip and Unified Memory to see which models run locally — or pick an LLM to find the fastest Mac for your budget.
+    </p>
+  </section>
+
+  <LlmCalculator client:load chips={chips} macs={macs} llms={llms} />
+</BaseLayout>

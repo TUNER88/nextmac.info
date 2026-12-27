@@ -1,0 +1,531 @@
+[
+  {
+    "slug": "macbook-neo",
+    "name": "MacBook Neo (13-inch)",
+    "category": "macbook-air",
+    "current": true,
+    "releaseDate": "2026-03-11",
+    "releaseHistory": [
+      "2026-03-11"
+    ],
+    "chipIds": [
+      "a18-pro"
+    ],
+    "basePriceUSD": 699,
+    "batteryHours": 16,
+    "ports": [
+      "2x USB-C (USB 3)",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "26",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Entry-level A18 Pro laptop with 8GB RAM; second-gen refresh rumored for Spring 2027."
+  },
+  {
+    "slug": "macbook-air-13",
+    "name": "MacBook Air 13-inch (M5)",
+    "category": "macbook-air",
+    "current": true,
+    "releaseDate": "2026-03-11",
+    "releaseHistory": [
+      "2020-03-18",
+      "2020-11-17",
+      "2022-07-15",
+      "2024-03-08",
+      "2025-03-12",
+      "2026-03-11"
+    ],
+    "chipIds": [
+      "m5"
+    ],
+    "basePriceUSD": 1299,
+    "batteryHours": 18,
+    "ports": [
+      "MagSafe 3",
+      "2x Thunderbolt 4",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "26",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "M6 MacBook Air refresh expected around March 2027; buy now only if you need one immediately."
+  },
+  {
+    "slug": "macbook-air-15",
+    "name": "MacBook Air 15-inch (M5)",
+    "category": "macbook-air",
+    "current": true,
+    "releaseDate": "2026-03-11",
+    "releaseHistory": [
+      "2023-06-13",
+      "2024-03-08",
+      "2025-03-12",
+      "2026-03-11"
+    ],
+    "chipIds": [
+      "m5"
+    ],
+    "basePriceUSD": 1499,
+    "batteryHours": 18,
+    "ports": [
+      "MagSafe 3",
+      "2x Thunderbolt 4",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "26",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Approaching annual March refresh cycle; M6 model likely in Spring 2027."
+  },
+  {
+    "slug": "macbook-pro-14",
+    "name": "MacBook Pro 14-inch (M6 / M5 Pro / M5 Max)",
+    "category": "macbook-pro",
+    "current": true,
+    "releaseDate": "2026-10-27",
+    "releaseHistory": [
+      "2021-10-26",
+      "2023-01-24",
+      "2023-11-07",
+      "2024-11-08",
+      "2025-10-22",
+      "2026-03-11",
+      "2026-10-27"
+    ],
+    "chipIds": [
+      "m6",
+      "m5-pro",
+      "m5-max"
+    ],
+    "basePriceUSD": 1799,
+    "batteryHours": 22,
+    "ports": [
+      "MagSafe 3",
+      "3x Thunderbolt 5 (TB4 on M6)",
+      "HDMI 2.1",
+      "SDXC slot",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "27",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Just updated in late October 2026 with M6 base model and PROLED XDR OLED touchscreen options."
+  },
+  {
+    "slug": "macbook-pro-16",
+    "name": "MacBook Pro 16-inch (M5 Pro / M5 Max)",
+    "category": "macbook-pro",
+    "current": true,
+    "releaseDate": "2026-10-27",
+    "releaseHistory": [
+      "2019-11-13",
+      "2021-10-26",
+      "2023-01-24",
+      "2023-11-07",
+      "2024-11-08",
+      "2026-03-11",
+      "2026-10-27"
+    ],
+    "chipIds": [
+      "m5-pro",
+      "m5-max"
+    ],
+    "basePriceUSD": 2699,
+    "batteryHours": 24,
+    "ports": [
+      "MagSafe 3",
+      "3x Thunderbolt 5",
+      "HDMI 2.1",
+      "SDXC slot",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "27",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "PROLED XDR touchscreen models launched November 2026 alongside M5 Pro and M5 Max configurations."
+  },
+  {
+    "slug": "mac-mini",
+    "name": "Mac mini (M6 / M5 Pro)",
+    "category": "mac-mini",
+    "current": true,
+    "releaseDate": "2026-08-25",
+    "releaseHistory": [
+      "2014-10-16",
+      "2018-10-30",
+      "2020-11-17",
+      "2023-01-24",
+      "2024-11-08",
+      "2026-08-25"
+    ],
+    "chipIds": [
+      "m6",
+      "m5-pro"
+    ],
+    "basePriceUSD": 899,
+    "batteryHours": null,
+    "ports": [
+      "3x Thunderbolt 5 (TB4 on M6)",
+      "2x Front USB-C",
+      "HDMI 2.1",
+      "Gigabit/10Gb Ethernet",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "27",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Freshly updated in August 2026 with 2nm M6 ($899) and M5 Pro ($1,699) options."
+  },
+  {
+    "slug": "imac-24",
+    "name": "iMac 24-inch (M6)",
+    "category": "imac",
+    "current": true,
+    "releaseDate": "2026-10-27",
+    "releaseHistory": [
+      "2017-06-05",
+      "2019-03-19",
+      "2020-08-04",
+      "2021-05-21",
+      "2023-11-07",
+      "2024-11-08",
+      "2026-10-27"
+    ],
+    "chipIds": [
+      "m6"
+    ],
+    "basePriceUSD": 1499,
+    "batteryHours": null,
+    "ports": [
+      "2x or 4x Thunderbolt 4",
+      "Gigabit Ethernet (power brick)",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "27",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Just launched in November 2026 with M6 (10- or 12-core CPU/GPU) and 4.5K Retina display."
+  },
+  {
+    "slug": "mac-studio",
+    "name": "Mac Studio (M5 Max / M5 Ultra)",
+    "category": "mac-studio",
+    "current": true,
+    "releaseDate": "2026-08-25",
+    "releaseHistory": [
+      "2022-03-18",
+      "2023-06-13",
+      "2025-03-12",
+      "2026-08-25"
+    ],
+    "chipIds": [
+      "m5-max",
+      "m5-ultra"
+    ],
+    "basePriceUSD": 2499,
+    "batteryHours": null,
+    "ports": [
+      "4x Rear Thunderbolt 5",
+      "2x Front Thunderbolt 5 / USB-C",
+      "2x USB-A",
+      "HDMI 2.1",
+      "10Gb Ethernet",
+      "SDXC slot",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "27",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Flagship desktop workstation with up to 512GB Unified Memory and 1.2 TB/s bandwidth on M5 Ultra."
+  },
+  {
+    "slug": "mac-pro",
+    "name": "Mac Pro (M2 Ultra, Discontinued)",
+    "category": "mac-pro",
+    "current": true,
+    "releaseDate": "2023-06-13",
+    "releaseHistory": [
+      "2013-12-19",
+      "2019-12-10",
+      "2023-06-13"
+    ],
+    "chipIds": [
+      "m2-ultra"
+    ],
+    "basePriceUSD": 6999,
+    "batteryHours": null,
+    "ports": [
+      "8x Thunderbolt 4",
+      "6x PCIe Gen 4 slots",
+      "2x HDMI",
+      "2x 10Gb Ethernet",
+      "3x USB-A"
+    ],
+    "minMacOS": "13",
+    "maxMacOS": "27",
+    "vintageStatus": "active",
+    "rumorNote": "Discontinued by Apple in March 2026 with no replacement planned. Choose Mac Studio (M5 Ultra) instead."
+  },
+  {
+    "slug": "macbook-air-m4-2025",
+    "name": "MacBook Air 13-inch (M4, 2025)",
+    "category": "macbook-air",
+    "current": false,
+    "releaseDate": "2025-03-12",
+    "releaseHistory": [
+      "2025-03-12"
+    ],
+    "chipIds": [
+      "m4"
+    ],
+    "basePriceUSD": 999,
+    "batteryHours": 18,
+    "ports": [
+      "MagSafe 3",
+      "2x Thunderbolt 4",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "15",
+    "maxMacOS": "27",
+    "vintageStatus": "active"
+  },
+  {
+    "slug": "mac-studio-2025",
+    "name": "Mac Studio (M4 Max / M3 Ultra, 2025)",
+    "category": "mac-studio",
+    "current": false,
+    "releaseDate": "2025-03-12",
+    "releaseHistory": [
+      "2025-03-12"
+    ],
+    "chipIds": [
+      "m4-max",
+      "m3-ultra"
+    ],
+    "basePriceUSD": 1999,
+    "batteryHours": null,
+    "ports": [
+      "4x Rear Thunderbolt 5",
+      "2x Front USB-C/TB5",
+      "HDMI 2.1",
+      "10Gb Ethernet",
+      "SDXC slot"
+    ],
+    "minMacOS": "15",
+    "maxMacOS": "27",
+    "vintageStatus": "active"
+  },
+  {
+    "slug": "mac-mini-m4-2024",
+    "name": "Mac mini (M4 / M4 Pro, 2024)",
+    "category": "mac-mini",
+    "current": false,
+    "releaseDate": "2024-11-08",
+    "releaseHistory": [
+      "2024-11-08"
+    ],
+    "chipIds": [
+      "m4",
+      "m4-pro"
+    ],
+    "basePriceUSD": 599,
+    "batteryHours": null,
+    "ports": [
+      "3x Thunderbolt 4/5",
+      "2x Front USB-C",
+      "HDMI 2.1",
+      "Gigabit Ethernet"
+    ],
+    "minMacOS": "15",
+    "maxMacOS": "27",
+    "vintageStatus": "active"
+  },
+  {
+    "slug": "macbook-air-m3-2024",
+    "name": "MacBook Air 13-inch (M3, 2024)",
+    "category": "macbook-air",
+    "current": false,
+    "releaseDate": "2024-03-08",
+    "releaseHistory": [
+      "2024-03-08"
+    ],
+    "chipIds": [
+      "m3"
+    ],
+    "basePriceUSD": 1099,
+    "batteryHours": 18,
+    "ports": [
+      "MagSafe 3",
+      "2x Thunderbolt 3",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "14",
+    "maxMacOS": "27",
+    "vintageStatus": "active"
+  },
+  {
+    "slug": "macbook-air-m2-2022",
+    "name": "MacBook Air 13-inch (M2, 2022)",
+    "category": "macbook-air",
+    "current": false,
+    "releaseDate": "2022-07-15",
+    "releaseHistory": [
+      "2022-07-15"
+    ],
+    "chipIds": [
+      "m2"
+    ],
+    "basePriceUSD": 1199,
+    "batteryHours": 18,
+    "ports": [
+      "MagSafe 3",
+      "2x Thunderbolt 3",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "12",
+    "maxMacOS": "27",
+    "vintageStatus": "active"
+  },
+  {
+    "slug": "macbook-pro-14-m1-2021",
+    "name": "MacBook Pro 14-inch (M1 Pro / Max, 2021)",
+    "category": "macbook-pro",
+    "current": false,
+    "releaseDate": "2021-10-26",
+    "releaseHistory": [
+      "2021-10-26"
+    ],
+    "chipIds": [
+      "m1-pro",
+      "m1-max"
+    ],
+    "basePriceUSD": 1999,
+    "batteryHours": 17,
+    "ports": [
+      "MagSafe 3",
+      "3x Thunderbolt 4",
+      "HDMI 2.0",
+      "SDXC slot",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "12",
+    "maxMacOS": "27",
+    "vintageStatus": "active"
+  },
+  {
+    "slug": "macbook-air-m1-2020",
+    "name": "MacBook Air 13-inch (M1, 2020)",
+    "category": "macbook-air",
+    "current": false,
+    "releaseDate": "2020-11-17",
+    "releaseHistory": [
+      "2020-11-17"
+    ],
+    "chipIds": [
+      "m1"
+    ],
+    "basePriceUSD": 999,
+    "batteryHours": 18,
+    "ports": [
+      "2x Thunderbolt 3",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "11",
+    "maxMacOS": "26",
+    "vintageStatus": "vintage",
+    "rumorNote": "First Apple Silicon MacBook Air; approaching end of major macOS feature updates."
+  },
+  {
+    "slug": "imac-27-intel-2020",
+    "name": "iMac 27-inch (Intel i7, 2020)",
+    "category": "imac",
+    "current": false,
+    "releaseDate": "2020-08-04",
+    "releaseHistory": [
+      "2020-08-04"
+    ],
+    "chipIds": [
+      "intel-i7-2020-imac"
+    ],
+    "basePriceUSD": 1799,
+    "batteryHours": null,
+    "ports": [
+      "2x Thunderbolt 3",
+      "4x USB-A",
+      "SDXC slot",
+      "Gigabit Ethernet"
+    ],
+    "minMacOS": "10.15",
+    "maxMacOS": "26",
+    "vintageStatus": "vintage",
+    "rumorNote": "Final Intel 27-inch iMac; macOS 26 Tahoe is its last major OS release."
+  },
+  {
+    "slug": "macbook-pro-13-intel-2020",
+    "name": "MacBook Pro 13-inch (Intel i5, 2020)",
+    "category": "macbook-pro",
+    "current": false,
+    "releaseDate": "2020-05-04",
+    "releaseHistory": [
+      "2020-05-04"
+    ],
+    "chipIds": [
+      "intel-i5-2020"
+    ],
+    "basePriceUSD": 1799,
+    "batteryHours": 10,
+    "ports": [
+      "4x Thunderbolt 3",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "10.15",
+    "maxMacOS": "26",
+    "vintageStatus": "vintage"
+  },
+  {
+    "slug": "macbook-pro-16-intel-2019",
+    "name": "MacBook Pro 16-inch (Intel i9, 2019)",
+    "category": "macbook-pro",
+    "current": false,
+    "releaseDate": "2019-11-13",
+    "releaseHistory": [
+      "2019-11-13"
+    ],
+    "chipIds": [
+      "intel-i9-2019"
+    ],
+    "basePriceUSD": 2399,
+    "batteryHours": 11,
+    "ports": [
+      "4x Thunderbolt 3",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "10.15",
+    "maxMacOS": "26",
+    "vintageStatus": "vintage",
+    "rumorNote": "Final Intel 16-inch MacBook Pro; huge efficiency and speed gains when upgrading to Apple Silicon."
+  },
+  {
+    "slug": "macbook-pro-15-intel-2018",
+    "name": "MacBook Pro 15-inch (Intel, 2018)",
+    "category": "macbook-pro",
+    "current": false,
+    "releaseDate": "2018-07-12",
+    "releaseHistory": [
+      "2018-07-12"
+    ],
+    "chipIds": [
+      "intel-i9-2019"
+    ],
+    "basePriceUSD": 2399,
+    "batteryHours": 10,
+    "ports": [
+      "4x Thunderbolt 3",
+      "3.5mm headphone jack"
+    ],
+    "minMacOS": "10.13",
+    "maxMacOS": "15",
+    "vintageStatus": "obsolete"
+  }
+]

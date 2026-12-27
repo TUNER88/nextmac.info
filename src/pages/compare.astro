@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import UpgradeCompare from "../components/UpgradeCompare";
+import { chips, macosVersions, macs } from "../lib/data";
+---
+
+<BaseLayout
+  title="Mac Upgrade Comparison — Intel & M1–M4 vs M5 & M6 | nextmac.info"
+  description="Compare your current Intel or older Apple Silicon Mac side-by-side against Apple's latest M5 and M6 lineup across Geekbench 6 CPU, Metal GPU, battery, and ports."
+>
+  <section class="mb-8">
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-900 dark:text-white">
+      Upgrade Comparison
+    </h1>
+    <p class="mt-2 max-w-2xl text-zinc-600 dark:text-zinc-400">
+      See the real-world jump in CPU, GPU, memory bandwidth, battery life, and macOS longevity from your current Mac to today's lineup.
+    </p>
+  </section>
+
+  <UpgradeCompare client:load macs={macs} chips={chips} macosVersions={macosVersions} />
+</BaseLayout>
